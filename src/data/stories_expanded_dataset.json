@@ -1,0 +1,1518 @@
+[
+  {
+    "id": "a1-1",
+    "title": "Der Morgen in Berlin",
+    "germanTitle": "Der Morgen in Berlin",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Thomas steht früh auf und trinkt einen heißen Kaffee in Berlin.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der Morgen in Berlin",
+        "paragraphs": [
+          [
+            "Es ist sieben Uhr morgens in Berlin.",
+            "Thomas steht auf und öffnet das Fenster.",
+            "Die Sonne scheint hell am blauen Himmel.",
+            "Er geht in die Küche und macht frischen Kaffee.",
+            "Thomas isst ein leckeres Brot mit Butter und Käse.",
+            "Er hört Musik im Radio und lächelt.",
+            "Um acht Uhr verlässt er die Wohnung und geht zur U-Bahn.",
+            "Der Tag beginnt sehr schön."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Es ist sieben Uhr morgens in Berlin.": "It is seven o'clock in the morning in Berlin.",
+          "Thomas steht auf und öffnet das Fenster.": "Thomas gets up and opens the window.",
+          "Die Sonne scheint hell am blauen Himmel.": "The sun is shining brightly in the blue sky.",
+          "Er geht in die Küche und macht frischen Kaffee.": "He goes into the kitchen and makes fresh coffee.",
+          "Thomas isst ein leckeres Brot mit Butter und Käse.": "Thomas eats delicious bread with butter and cheese.",
+          "Er hört Musik im Radio und lächelt.": "He listens to music on the radio and smiles.",
+          "Um acht Uhr verlässt er die Wohnung und geht zur U-Bahn.": "At eight o'clock he leaves the apartment and goes to the subway.",
+          "Der Tag beginnt sehr schön.": "The day begins very nicely."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-2",
+    "title": "Im Supermarkt",
+    "germanTitle": "Im Supermarkt",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Maria kauft frisches Gemüse und Obst für das Abendessen.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Im Supermarkt",
+        "paragraphs": [
+          [
+            "Maria braucht Lebensmittel für die Woche.",
+            "Sie nimmt einen Einkaufswagen am Eingang.",
+            "Zuerst kauft sie rote Äpfel und gelbe Bananen.",
+            "Dann sucht sie frische Milch und zwei Flaschen Wasser.",
+            "An der Kasse bezahlt Maria zwanzig Euro.",
+            "Die Verkäuferin sagt freundlich: Auf Wiedersehen!",
+            "Maria geht zufrieden nach Hause."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Maria braucht Lebensmittel für die Woche.": "Maria needs groceries for the week.",
+          "Sie nimmt einen Einkaufswagen am Eingang.": "She takes a shopping cart at the entrance.",
+          "Zuerst kauft sie rote Äpfel und gelbe Bananen.": "First she buys red apples and yellow bananas.",
+          "Dann sucht sie frische Milch und zwei Flaschen Wasser.": "Then she looks for fresh milk and two bottles of water.",
+          "An der Kasse bezahlt Maria zwanzig Euro.": "At the checkout, Maria pays twenty euros.",
+          "Die Verkäuferin sagt freundlich: Auf Wiedersehen!": "The cashier says kindly: Goodbye!",
+          "Maria geht zufrieden nach Hause.": "Maria goes home satisfied."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-3",
+    "title": "Das neue Fahrrad",
+    "germanTitle": "Das neue Fahrrad",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Paul bekommt ein blaues Fahrrad zum Geburtstag.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Das neue Fahrrad",
+        "paragraphs": [
+          [
+            "Heute ist ein besonderer Tag für Paul.",
+            "Er feiert seinen zehnten Geburtstag.",
+            "Seine Eltern schenken ihm ein schönes blaues Fahrrad.",
+            "Paul freut sich sehr und sagt Danke.",
+            "Er setzt seinen Helm auf und fährt in den Park.",
+            "Das Fahrrad fährt sehr schnell.",
+            "Paul lacht laut im Wind."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Heute ist ein besonderer Tag für Paul.": "Today is a special day for Paul.",
+          "Er feiert seinen zehnten Geburtstag.": "He is celebrating his tenth birthday.",
+          "Seine Eltern schenken ihm ein schönes blaues Fahrrad.": "His parents give him a nice blue bicycle.",
+          "Paul freut sich sehr und sagt Danke.": "Paul is very happy and says thank you.",
+          "Er setzt seinen Helm auf und fährt in den Park.": "He puts on his helmet and rides into the park.",
+          "Das Fahrrad fährt sehr schnell.": "The bicycle rides very fast.",
+          "Paul lacht laut im Wind.": "Paul laughs out loud in the wind."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-4",
+    "title": "Ein Tag am See",
+    "germanTitle": "Ein Tag am See",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Anna und Peter machen ein Picknick am ruhigen See.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Ein Tag am See",
+        "paragraphs": [
+          [
+            "Im Sommer ist es warm in Deutschland.",
+            "Anna und Peter fahren mit dem Bus zum See.",
+            "Das Wasser ist klar und erfrischend.",
+            "Sie legen eine große Decke ins grüne Gras.",
+            "Peter bringt leckere Sandwichs und Saft mit.",
+            "Sie schwimmen im See und genießen die Sonne.",
+            "Am Abend fahren sie glücklich heim."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Im Sommer ist es warm in Deutschland.": "In summer it is warm in Germany.",
+          "Anna und Peter fahren mit dem Bus zum See.": "Anna and Peter take the bus to the lake.",
+          "Das Wasser ist klar und erfrischend.": "The water is clear and refreshing.",
+          "Sie legen eine große Decke ins grüne Gras.": "They place a large blanket on the green grass.",
+          "Peter bringt leckere Sandwichs und Saft mit.": "Peter brings delicious sandwiches and juice.",
+          "Sie schwimmen im See und genießen die Sonne.": "They swim in the lake and enjoy the sun.",
+          "Am Abend fahren sie glücklich heim.": "In the evening they happily drive home."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-5",
+    "title": "Der kleine Hund Max",
+    "germanTitle": "Der kleine Hund Max",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Max ist ein verspielter brauner Hund, der Bälle liebt.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der kleine Hund Max",
+        "paragraphs": [
+          [
+            "Max ist ein kleiner brauner Hund.",
+            "Er hat große Ohren und eine schwarze Nase.",
+            "Jeden Nachmittag spielt Max im Garten.",
+            "Er rennt hinter einem roten Ball her.",
+            "Wenn er müde ist, schläft er auf seinem Kissen.",
+            "Alle Kinder im Haus lieben Max.",
+            "Er ist der beste Freund der Familie."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Max ist ein kleiner brauner Hund.": "Max is a small brown dog.",
+          "Er hat große Ohren und eine schwarze Nase.": "He has big ears and a black nose.",
+          "Jeden Nachmittag spielt Max im Garten.": "Every afternoon Max plays in the garden.",
+          "Er rennt hinter einem roten Ball her.": "He runs after a red ball.",
+          "Wenn er müde ist, schläft er auf seinem Kissen.": "When he is tired, he sleeps on his pillow.",
+          "Alle Kinder im Haus lieben Max.": "All the children in the house love Max.",
+          "Er ist der beste Freund der Familie.": "He is the family's best friend."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-6",
+    "title": "Der Bäcker Hans",
+    "germanTitle": "Der Bäcker Hans",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Bäcker Hans steht um drei Uhr auf und backt frische Brötchen.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der Bäcker Hans",
+        "paragraphs": [
+          [
+            "Hans ist Bäcker von Beruf.",
+            "Er steht schon um drei Uhr nachts auf.",
+            "In der Bäckerei duftet es nach frischem Brot.",
+            "Hans macht warme Brötchen und süße Kuchen.",
+            "Um sieben Uhr kommen die ersten Kunden.",
+            "Sie kaufen frische Brezeln für das Frühstück.",
+            "Hans lächelt und wünscht allen einen guten Tag."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Hans ist Bäcker von Beruf.": "Hans is a baker by profession.",
+          "Er steht schon um drei Uhr nachts auf.": "He gets up as early as three o'clock at night.",
+          "In der Bäckerei duftet es nach frischem Brot.": "The bakery smells of fresh bread.",
+          "Hans macht warme Brötchen und süße Kuchen.": "Hans makes warm rolls and sweet cakes.",
+          "Um sieben Uhr kommen die ersten Kunden.": "At seven o'clock the first customers arrive.",
+          "Sie kaufen frische Brezeln für das Frühstück.": "They buy fresh pretzels for breakfast.",
+          "Hans lächelt und wünscht allen einen guten Tag.": "Hans smiles and wishes everyone a good day."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-7",
+    "title": "Ein Brief aus München",
+    "germanTitle": "Ein Brief aus München",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Sofia schreibt einen netten Brief an ihre Großmutter.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Ein Brief aus München",
+        "paragraphs": [
+          [
+            "Sofia wohnt seit einem Monat in München.",
+            "Sie nimmt Stift und Papier in die Hand.",
+            "Sie schreibt einen lieben Brief an ihre Oma.",
+            "Sofia erzählt von ihrer neuen Wohnung und der Arbeit.",
+            "München ist eine wunderschöne Stadt mit vielen Parks.",
+            "Sie klebt eine Briefmarke auf den Umschlag.",
+            "Morgen wirft sie den Brief in den Postkasten."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Sofia wohnt seit einem Monat in München.": "Sofia has been living in Munich for a month.",
+          "Sie nimmt Stift und Papier in die Hand.": "She picks up pen and paper.",
+          "Sie schreibt einen lieben Brief an ihre Oma.": "She writes a sweet letter to her grandma.",
+          "Sofia erzählt von ihrer neuen Wohnung und der Arbeit.": "Sofia talks about her new apartment and work.",
+          "München ist eine wunderschöne Stadt mit vielen Parks.": "Munich is a beautiful city with many parks.",
+          "Sie klebt eine Briefmarke auf den Umschlag.": "She sticks a stamp on the envelope.",
+          "Morgen wirft sie den Brief in den Postkasten.": "Tomorrow she drops the letter into the mailbox."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-8",
+    "title": "Die Kaffeepause",
+    "germanTitle": "Die Kaffeepause",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Kollegen machen eine kurze Pause im Büro.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Die Kaffeepause",
+        "paragraphs": [
+          [
+            "Es ist zwölf Uhr mittags im Büro.",
+            "Markus und Julia machen eine Kaffeepause.",
+            "Sie gehen zusammen in die kleine Küche.",
+            "Markus trinkt Cappuccino und Julia nimmt Tee.",
+            "Sie sprechen über ihre Pläne für das Wochenende.",
+            "Die Pause dauert fünfzehn Minuten.",
+            "Danach arbeiten beide konzentriert weiter."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Es ist zwölf Uhr mittags im Büro.": "It is twelve o'clock noon in the office.",
+          "Markus und Julia machen eine Kaffeepause.": "Markus and Julia take a coffee break.",
+          "Sie gehen zusammen in die kleine Küche.": "They go into the small kitchen together.",
+          "Markus trinkt Cappuccino und Julia nimmt Tee.": "Markus drinks cappuccino and Julia has tea.",
+          "Sie sprechen über ihre Pläne für das Wochenende.": "They talk about their plans for the weekend.",
+          "Die Pause dauert fünfzehn Minuten.": "The break lasts fifteen minutes.",
+          "Danach arbeiten beide konzentriert weiter.": "After that, both continue working focused."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-9",
+    "title": "Im Stadtpark",
+    "germanTitle": "Im Stadtpark",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Ein entspannter Nachmittag unter grünen Bäumen.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Im Stadtpark",
+        "paragraphs": [
+          [
+            "Der Stadtpark ist groß und grün.",
+            "Viele Menschen gehen hier spazieren.",
+            "Kinder spielen lachend auf dem Spielplatz.",
+            "Ein alter Mann füttert die Enten am Teich.",
+            "Zwei Jugendliche spielen Gitarre unter einer Eiche.",
+            "Die Vögel singen schöne Lieder.",
+            "Der Park ist ein ruhiger Ort in der Stadt."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Der Stadtpark ist groß und grün.": "The city park is large and green.",
+          "Viele Menschen gehen hier spazieren.": "Many people go for a walk here.",
+          "Kinder spielen lachend auf dem Spielplatz.": "Children laughingly play on the playground.",
+          "Ein alter Mann füttert die Enten am Teich.": "An old man feeds the ducks at the pond.",
+          "Zwei Jugendliche spielen Gitarre unter einer Eiche.": "Two teenagers play guitar under an oak tree.",
+          "Die Vögel singen schöne Lieder.": "The birds sing beautiful songs.",
+          "Der Park ist ein ruhiger Ort in der Stadt.": "The park is a quiet place in the city."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-10",
+    "title": "Mein Geburtstag",
+    "germanTitle": "Mein Geburtstag",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Laura feiert mit Freunden und einer leckeren Schokoladentorte.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Mein Geburtstag",
+        "paragraphs": [
+          [
+            "Heute habe ich Geburtstag!",
+            "Meine besten Freunde kommen um fünf Uhr zu Besuch.",
+            "Meine Mutter hat eine Schokoladentorte gebacken.",
+            "Auf der Torte stehen zwei Kerzen.",
+            "Wir singen zusammen Lieder und essen Kuchen.",
+            "Ich bekomme tolle Geschenke und Spiele.",
+            "Es ist eine wunderbare Geburtstagsfeier."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Heute habe ich Geburtstag!": "Today is my birthday!",
+          "Meine besten Freunde kommen um fünf Uhr zu Besuch.": "My best friends come to visit at five o'clock.",
+          "Meine Mutter hat eine Schokoladentorte gebacken.": "My mother baked a chocolate cake.",
+          "Auf der Torte stehen zwei Kerzen.": "There are two candles on the cake.",
+          "Wir singen zusammen Lieder und essen Kuchen.": "We sing songs together and eat cake.",
+          "Ich bekomme tolle Geschenke und Spiele.": "I get great presents and games.",
+          "Es ist eine wunderbare Geburtstagsfeier.": "It is a wonderful birthday party."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1a2-1",
+    "title": "Reise nach Hamburg",
+    "germanTitle": "Reise nach Hamburg",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A1 - A2",
+    "accentColor": "#C15B3D",
+    "description": "Lukas nimmt den Zug nach Hamburg und erkundet den berühmten Hafen.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Reise nach Hamburg",
+        "paragraphs": [
+          [
+            "Lukas steht sehr früh am Morgen auf, um seine Reise nach Hamburg vorzubereiten.",
+            "Er packt seinen Rucksack mit Kleidung, einer Kamera und einer Flasche Wasser.",
+            "Pünktlich um sieben Uhr erreicht er den geschäftigen Hauptbahnhof.",
+            "Der moderne ICE-Zug fährt zügig auf Gleis vier ein.",
+            "Lukas findet schnell seinen reservierten Sitzplatz am Fenster.",
+            "Während der Fahrt schaut er fasziniert auf die vorbeifliegende Landschaft.",
+            "Nach genau zwei Stunden erreicht der Zug den Hamburger Hauptbahnhof.",
+            "Lukas geht zuerst zum berühmten Hafen an der Elbe.",
+            "Dort sieht er riesige Containerschiffe und historische Segelschiffe.",
+            "Kreischende Möwen fliegen hoch oben im windigen Himmel.",
+            "An einem traditionellen Marktstand kauft er sich ein frisches Fischbrötchen.",
+            "Das Brötchen mit Lachs und Zwiebeln schmeckt fantastisch.",
+            "Danach macht er eine Rundfahrt mit einer kleinen Hafenfähre.",
+            "Der Kapitän erzählt viele spannende Geschichten über die Speicherstadt.",
+            "Lukas macht wunderschöne Fotos von den alten Backsteingebäuden.",
+            "Am späten Nachmittag ruht er sich in einem Park nahe der Alster aus.",
+            "Hamburg ist wirklich eine der schönsten Städte Deutschlands.",
+            "Glücklich und erfüllt von den Eindrücken tritt er die Heimreise an."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Lukas steht sehr früh am Morgen auf, um seine Reise nach Hamburg vorzubereiten.": "Lukas gets up very early in the morning to prepare his trip to Hamburg.",
+          "Er packt seinen Rucksack mit Kleidung, einer Kamera und einer Flasche Wasser.": "He packs his backpack with clothes, a camera, and a bottle of water.",
+          "Pünktlich um sieben Uhr erreicht er den geschäftigen Hauptbahnhof.": "Punctually at seven o'clock he reaches the busy main train station.",
+          "Der moderne ICE-Zug fährt zügig auf Gleis vier ein.": "The modern ICE train arrives swiftly on platform four.",
+          "Lukas findet schnell seinen reservierten Sitzplatz am Fenster.": "Lukas quickly finds his reserved seat by the window.",
+          "Während der Fahrt schaut er fasziniert auf die vorbeifliegende Landschaft.": "During the journey he looks fascinated at the passing landscape.",
+          "Nach genau zwei Stunden erreicht der Zug den Hamburger Hauptbahnhof.": "After exactly two hours the train reaches Hamburg main station.",
+          "Lukas geht zuerst zum berühmten Hafen an der Elbe.": "Lukas goes first to the famous harbor on the Elbe river.",
+          "Dort sieht er riesige Containerschiffe und historische Segelschiffe.": "There he sees huge container ships and historic sailing ships.",
+          "Kreischende Möwen fliegen hoch oben im windigen Himmel.": "Screeching seagulls fly high above in the windy sky.",
+          "An einem traditionellen Marktstand kauft er sich ein frisches Fischbrötchen.": "At a traditional market stall he buys a fresh fish sandwich.",
+          "Das Brötchen mit Lachs und Zwiebeln schmeckt fantastisch.": "The sandwich with salmon and onions tastes fantastic.",
+          "Danach macht er eine Rundfahrt mit einer kleinen Hafenfähre.": "Afterwards he takes a round trip on a small harbor ferry.",
+          "Der Kapitän erzählt viele spannende Geschichten über die Speicherstadt.": "The captain tells many exciting stories about the warehouse district.",
+          "Lukas macht wunderschöne Fotos von den alten Backsteingebäuden.": "Lukas takes beautiful photos of the old brick buildings.",
+          "Am späten Nachmittag ruht er sich in einem Park nahe der Alster aus.": "In the late afternoon he rests in a park near the Alster lake.",
+          "Hamburg ist wirklich eine der schönsten Städte Deutschlands.": "Hamburg is truly one of the most beautiful cities in Germany.",
+          "Glücklich und erfüllt von den Eindrücken tritt er die Heimreise an.": "Happily and fulfilled by the impressions he begins his journey home."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1a2-2",
+    "title": "Der verlorene Schlüssel",
+    "germanTitle": "Der verlorene Schlüssel",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A1 - A2",
+    "accentColor": "#C15B3D",
+    "description": "Felix sucht aufgeregt seinen Haustürschlüssel am späten Abend.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der verlorene Schlüssel",
+        "paragraphs": [
+          [
+            "Felix kommt nach einem langen Arbeitstag müde in seinem Wohnhaus an.",
+            "Er steigt die Treppen zum dritten Stock hinauf.",
+            "Vor seiner Wohnungstür greift er wie gewohnt in seine rechte Jackentasche.",
+            "Plötzlich bleibt sein Herz stehen: Die Tasche ist komplett leer!",
+            "Aufgeregt durchsucht er seinen Rucksack und alle anderen Taschen.",
+            "Der Haustürschlüssel ist unauffindbar verschwunden.",
+            "Felix versucht ruhig zu bleiben und überlegt logisch.",
+            "Er erinnert sich an seinen Weg von der U-Bahn-Station nach Hause.",
+            "Vielleicht ist der Schlüssel aus der Tasche gefallen, als er sein Handy holte.",
+            "Er geht langsam die dunkle Straße wieder zurück.",
+            "Er leuchtet mit der Taschenlampe seines Handys auf den Bürgersteig.",
+            "Plötzlich entdeckt er etwas Metallisches im Schatten einer Laterne.",
+            "Es ist tatsächlich sein großer Schlüsselbund mit dem roten Anhänger!",
+            "Felix atmet tief und erleichtert aus.",
+            "Er hebt den Schlüssel auf und wischt den Staub ab.",
+            "Zehn Minuten später sitzt er dankbar auf seiner gemütlichen Couch.",
+            "Ab jetzt passt er immer ganz besonders gut auf seinen Schlüssel auf."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Felix kommt nach einem langen Arbeitstag müde in seinem Wohnhaus an.": "Felix arrives tired at his apartment building after a long workday.",
+          "Er steigt die Treppen zum dritten Stock hinauf.": "He climbs the stairs up to the third floor.",
+          "Vor seiner Wohnungstür greift er wie gewohnt in seine rechte Jackentasche.": "In front of his apartment door he reaches into his right jacket pocket as usual.",
+          "Plötzlich bleibt sein Herz stehen: Die Tasche ist komplett leer!": "Suddenly his heart stops: The pocket is completely empty!",
+          "Aufgeregt durchsucht er seinen Rucksack und alle anderen Taschen.": "Excitedly he searches through his backpack and all other pockets.",
+          "Der Haustürschlüssel ist unauffindbar verschwunden.": "The house key has disappeared without a trace.",
+          "Felix versucht ruhig zu bleiben und überlegt logisch.": "Felix tries to stay calm and thinks logically.",
+          "Er erinnert sich an seinen Weg von der U-Bahn-Station nach Hause.": "He remembers his path home from the subway station.",
+          "Vielleicht ist der Schlüssel aus der Tasche gefallen, als er sein Handy holte.": "Perhaps the key fell out of the pocket when he fetched his phone.",
+          "Er geht langsam die dunkle Straße wieder zurück.": "He slowly walks back down the dark street.",
+          "Er leuchtet mit der Taschenlampe seines Handys auf den Bürgersteig.": "He shines his phone's flashlight onto the sidewalk.",
+          "Plötzlich entdeckt er etwas Metallisches im Schatten einer Laterne.": "Suddenly he discovers something metallic in the shadow of a streetlight.",
+          "Es ist tatsächlich sein großer Schlüsselbund mit dem roten Anhänger!": "It is indeed his large key ring with the red keychain!",
+          "Felix atmet tief und erleichtert aus.": "Felix exhales deeply and relieved.",
+          "Er hebt den Schlüssel auf und wischt den Staub ab.": "He picks up the key and wipes off the dust.",
+          "Zehn Minuten später sitzt er dankbar auf seiner gemütlichen Couch.": "Ten minutes later he sits gratefully on his cozy couch.",
+          "Ab jetzt passt er immer ganz besonders gut auf seinen Schlüssel auf.": "From now on he always takes extra good care of his key."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1a2-3",
+    "title": "Das Sommerfest in der Nachbarschaft",
+    "germanTitle": "Das Sommerfest in der Nachbarschaft",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A1 - A2",
+    "accentColor": "#C15B3D",
+    "description": "Ein buntes Fest mit Nachbarn, Musik und gutem Essen im Garten.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Das Sommerfest in der Nachbarschaft",
+        "paragraphs": [
+          [
+            "Jedes Jahr im Juli veranstalten die Anwohner ein großes Sommerfest.",
+            "Der gemeinsame Hinterhof wird dafür festlich mit Lichterketten geschmückt.",
+            "Schon am Vormittag stellen die Nachbarn lange Holztische und Bänke auf.",
+            "Jede Familie bringt eine leckere Spezialität für das Buffet mit.",
+            "Herr Müller heizt den Holzkohlegrill an und grillt Würstchen.",
+            "Frau Becker serviert ihren berühmten frischen Nudelsalat mit Tomaten.",
+            "Die Kinder rennen fröhlich herum und spielen Verstecken.",
+            "Zwei Jugendliche spielen leise Gitarre auf der Rasenfläche.",
+            "Die Stimmung ist entspannt, warm und sehr herzlich.",
+            "Man spricht über den Urlaub, die Arbeit und die Gartenpflege.",
+            "Später am Abend zünden sie kleine Kerzen in Gläsern an.",
+            "Ein kühler Abendwind weht sanft durch die Bäume.",
+            "Niemand möchte nach Hause gehen, weil es so gemütlich ist.",
+            "Erst nach Mitternacht räumen alle gemeinsam die Tische auf.",
+            "Das Sommerfest stärkt die Freundschaft in der ganzen Nachbarschaft."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Jedes Jahr im Juli veranstalten die Anwohner ein großes Sommerfest.": "Every year in July the residents organize a big summer festival.",
+          "Der gemeinsame Hinterhof wird dafür festlich mit Lichterketten geschmückt.": "The shared courtyard is festively decorated with string lights for this.",
+          "Schon am Vormittag stellen die Nachbarn lange Holztische und Bänke auf.": "As early as the morning, neighbors set up long wooden tables and benches.",
+          "Jede Familie bringt eine leckere Spezialität für das Buffet mit.": "Every family brings a delicious specialty for the buffet.",
+          "Herr Müller heizt den Holzkohlegrill an und grillt Würstchen.": "Mr. Müller heats up the charcoal grill and grills sausages.",
+          "Frau Becker serviert ihren berühmten frischen Nudelsalat mit Tomaten.": "Mrs. Becker serves her famous fresh pasta salad with tomatoes.",
+          "Die Kinder rennen fröhlich herum und spielen Verstecken.": "The children run around happily and play hide and seek.",
+          "Zwei Jugendliche spielen leise Gitarre auf der Rasenfläche.": "Two teenagers play guitar quietly on the lawn area.",
+          "Die Stimmung ist entspannt, warm und sehr herzlich.": "The mood is relaxed, warm, and very cordial.",
+          "Man spricht über den Urlaub, die Arbeit und die Gartenpflege.": "People talk about vacation, work, and gardening.",
+          "Später am Abend zünden sie kleine Kerzen in Gläsern an.": "Later in the evening they light small candles in glasses.",
+          "Ein kühler Abendwind weht sanft durch die Bäume.": "A cool evening breeze blows gently through the trees.",
+          "Niemand möchte nach Hause gehen, weil es so gemütlich ist.": "Nobody wants to go home because it is so cozy.",
+          "Erst nach Mitternacht räumen alle gemeinsam die Tische auf.": "Only after midnight everyone cleans up the tables together.",
+          "Das Sommerfest stärkt die Freundschaft in der ganzen Nachbarschaft.": "The summer festival strengthens friendship in the whole neighborhood."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1a2-4",
+    "title": "Ein Abend im Restaurant",
+    "germanTitle": "Ein Abend im Restaurant",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A1 - A2",
+    "accentColor": "#C15B3D",
+    "description": "Claudia und Ben feiern ihren Jahrestag bei einem Italiener.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Ein Abend im Restaurant",
+        "paragraphs": [
+          [
+            "Heute Abend feiern Claudia und Ben ihren fünfjährigen Jahrestag.",
+            "Sie haben einen kleinen Tisch in ihrem Lieblingsrestaurant reserviert.",
+            "Das italienische Trattoria ist gemütlich mit Kerzen beleuchtet.",
+            "Der freundliche Kellner begrüßt das Paar herzlich auf Italienisch.",
+            "Er reicht ihnen die Speisekarte und bringt zwei Gläser Wasser.",
+            "Claudia entscheidet sich für hausgemachte Pasta mit Trüffelsoße.",
+            "Ben bestellt eine steinofenfrische Pizza mit Schinken und Rucola.",
+            "Während sie auf das Essen warten, stoßen sie mit Prosecco an.",
+            "Sie erinnern sich an ihren ersten gemeinsamen Urlaub in Rom.",
+            "Nach kurzer Zeit wird das heiße Essen an den Tisch gebracht.",
+            "Es duftet wunderbar nach Oregano, Knoblauch und frischem Käse.",
+            "Beide sind begeistert vom fantastischen Geschmack der Gerichte.",
+            "Zum Abschluss bestellen sie noch zwei Tassen Espresso und Tiramisu.",
+            "Der Abend verfliegt wie im Flug in angenehmer Atmosphäre.",
+            "Glücklich verlassen sie das Restaurant unter dem Sternenhimmel."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Heute Abend feiern Claudia und Ben ihren fünfjährigen Jahrestag.": "Tonight Claudia and Ben celebrate their five-year anniversary.",
+          "Sie haben einen kleinen Tisch in ihrem Lieblingsrestaurant reserviert.": "They reserved a small table in their favorite restaurant.",
+          "Das italienische Trattoria ist gemütlich mit Kerzen beleuchtet.": "The Italian trattoria is cozy with candle lighting.",
+          "Der freundliche Kellner begrüßt das Paar herzlich auf Italienisch.": "The friendly waiter welcomes the couple warmly in Italian.",
+          "Er reicht ihnen die Speisekarte und bringt zwei Gläser Wasser.": "He hands them the menu and brings two glasses of water.",
+          "Claudia entscheidet sich für hausgemachte Pasta mit Trüffelsoße.": "Claudia decides on homemade pasta with truffle sauce.",
+          "Ben bestellt eine steinofenfrische Pizza mit Schinken und Rucola.": "Ben orders a stone-oven fresh pizza with ham and arugula.",
+          "Während sie auf das Essen warten, stoßen sie mit Prosecco an.": "While they wait for the food, they toast with Prosecco.",
+          "Sie erinnern sich an ihren ersten gemeinsamen Urlaub in Rom.": "They remember their first joint vacation in Rome.",
+          "Nach kurzer Zeit wird das heiße Essen an den Tisch gebracht.": "After a short time the hot food is brought to the table.",
+          "Es duftet wunderbar nach Oregano, Knoblauch und frischem Käse.": "It smells wonderfully of oregano, garlic, and fresh cheese.",
+          "Beide sind begeistert vom fantastischen Geschmack der Gerichte.": "Both are thrilled by the fantastic taste of the dishes.",
+          "Zum Abschluss bestellen sie noch zwei Tassen Espresso und Tiramisu.": "To finish they order two cups of espresso and tiramisu.",
+          "Der Abend verfliegt wie im Flug in angenehmer Atmosphäre.": "The evening flies by in a pleasant atmosphere.",
+          "Glücklich verlassen sie das Restaurant unter dem Sternenhimmel.": "Happily they leave the restaurant under the starry sky."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1a2-5",
+    "title": "Die mutige Katze Mimmi",
+    "germanTitle": "Die mutige Katze Mimmi",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A1 - A2",
+    "accentColor": "#C15B3D",
+    "description": "Mimmi klettert hoch in den alten Kirschbaum im Garten.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Die mutige Katze Mimmi",
+        "paragraphs": [
+          [
+            "Mimmi ist eine kleine weiße Katze mit seidigem Fell und grünen Augen.",
+            "Sie liebt es, Schmetterlinge im bunten Blumenbeet zu jagen.",
+            "An einem sonnigen Nachmittag entdeckt sie einen Eichhörnchenbaum.",
+            "Neugierig klettert sie Schritt für Schritt den Stamm hinauf.",
+            "Der große Kirschbaum ist viel höher als das Haus.",
+            "Oben angekommen setzt sich Mimmi stolz auf einen dicken Ast.",
+            "Von hier oben kann sie den ganzen Garten überblicken.",
+            "Doch plötzlich schlägt das Wetter um und der Wind wird stark.",
+            "Die Äste wackeln gefährlich und Mimmi bekommt Angst.",
+            "Sie traut sich nicht mehr, den steilen Stamm hinabzuklettern.",
+            "Verzweifelt miaut sie laut um Hilfe.",
+            "Jan hört das Jammern der Katze aus dem Haus.",
+            "Er rennt sofort in den Garten und sieht Mimmi ganz oben sitzen.",
+            "Jan holt eine stabile Aluminiumleiter aus der Scheune.",
+            "Vorsichtig klettert er hoch und nimmt die zitternde Katze auf den Arm.",
+            "Sicher am Boden angekommen schnurrt Mimmi dankbar an seiner Schulter."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Mimmi ist eine kleine weiße Katze mit seidigem Fell und grünen Augen.": "Mimmi is a small white cat with silky fur and green eyes.",
+          "Sie liebt es, Schmetterlinge im bunten Blumenbeet zu jagen.": "She loves chasing butterflies in the colorful flower bed.",
+          "An einem sonnigen Nachmittag entdeckt sie einen Eichhörnchenbaum.": "On a sunny afternoon she discovers a squirrel tree.",
+          "Neugierig klettert sie Schritt für Schritt den Stamm hinauf.": "Curiously she climbs step by step up the trunk.",
+          "Der große Kirschbaum ist viel höher als das Haus.": "The large cherry tree is much higher than the house.",
+          "Oben angekommen setzt sich Mimmi stolz auf einen dicken Ast.": "Having arrived at the top, Mimmi sits proudly on a thick branch.",
+          "Von hier oben kann sie den ganzen Garten überblicken.": "From up here she can overlook the whole garden.",
+          "Doch plötzlich schlägt das Wetter um und der Wind wird stark.": "But suddenly the weather changes and the wind becomes strong.",
+          "Die Äste wackeln gefährlich und Mimmi bekommt Angst.": "The branches shake dangerously and Mimmi gets scared.",
+          "Sie traut sich nicht mehr, den steilen Stamm hinabzuklettern.": "She no longer dares to climb down the steep trunk.",
+          "Verzweifelt miaut sie laut um Hilfe.": "Desperately she meows loudly for help.",
+          "Jan hört das Jammern der Katze aus dem Haus.": "Jan hears the cat's whining from the house.",
+          "Er rennt sofort in den Garten und sieht Mimmi ganz oben sitzen.": "He immediately runs into the garden and sees Mimmi sitting at the very top.",
+          "Jan holt eine stabile Aluminiumleiter aus der Scheune.": "Jan fetches a sturdy aluminum ladder from the barn.",
+          "Vorsichtig klettert er hoch und nimmt die zitternde Katze auf den Arm.": "Carefully he climbs up and takes the trembling cat in his arms.",
+          "Sicher am Boden angekommen schnurrt Mimmi dankbar an seiner Schulter.": "Safely arrived on the ground, Mimmi purrs gratefully against his shoulder."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a2-1",
+    "title": "Das Geheimnis auf dem alten Dachboden",
+    "germanTitle": "Das Geheimnis auf dem alten Dachboden",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A2",
+    "accentColor": "#4A7C59",
+    "description": "Hard Mode: Eine geheimnisvolle Eichenkiste mit alten Dokumenten aus dem Jahr 1920.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Das Geheimnis auf dem alten Dachboden",
+        "paragraphs": [
+          [
+            "Während eines verregneten Sonntagsbeschlusses entscheidet sich Clara, den Speicher gründlich aufzuräumen.",
+            "Seit Jahrzehnten wurden hier alte Möbel, Kisten und vergessene Gegenstände gestapelt.",
+            "Hinter einem schweren Kleiderschrank bemerkt sie eine ungewöhnliche Holztruhe aus dunkler Eiche.",
+            "Die Truhe ist mit dickem Staub bedeckt und besitzt ein massives Messingschloss.",
+            "Clara erinnert sich an einen kleinen rostigen Schlüssel, den sie in der Kommode ihrer Urgroßmutter fand.",
+            "Mit vorsichtigen Händen steckt sie den Schlüssel ins Schloss und dreht ihn langsam um.",
+            "Ein leises Knacken ertönt, woraufhin sich der schwere Holzdeckel mit einem Knarren öffnet.",
+            "Im Inneren der Schatulle liegen stapelweise vergilbte Briefe und handgeschriebene Tagebücher.",
+            "Die elegant geschwungene Sütterlin-Handschrift strotzt vor historischen Details aus den zwanziger Jahren.",
+            "Besonders faszinierend ist ein altes Schwarz-Weiß-Foto einer jungen Frau vor dem Brandenburger Tor.",
+            "Auf der Rückseite steht in feiner Tinte geschrieben: 'Für immer dein, Berlin 1924'.",
+            "Clara spürt, wie die Geschichte ihrer eigener Familie plötzlich lebendig wird.",
+            "Stundenlang liest sie aufgeregt in den persönlichen Aufzeichnungen ihrer Vorfahren.",
+            "Sie beschließt, alle Dokumente digital zu scannen und als Familienchronik zu bewahren.",
+            "Diese zufällige Entdeckung bereichert ihr Verständnis für ihre eigene Herkunft nachhaltig."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Während eines verregneten Sonntagsbeschlusses entscheidet sich Clara, den Speicher gründlich aufzuräumen.": "During a rainy Sunday decision, Clara decides to thoroughly tidy up the attic.",
+          "Seit Jahrzehnten wurden hier alte Möbel, Kisten und vergessene Gegenstände gestapelt.": "For decades, old furniture, boxes, and forgotten items have been stacked here.",
+          "Hinter einem schweren Kleiderschrank bemerkt sie eine ungewöhnliche Holztruhe aus dunkler Eiche.": "Behind a heavy wardrobe, she notices an unusual wooden chest made of dark oak.",
+          "Die Truhe ist mit dickem Staub bedeckt und besitzt ein massives Messingschloss.": "The chest is covered in thick dust and possesses a solid brass lock.",
+          "Clara erinnert sich an einen kleinen rostigen Schlüssel, den sie in der Kommode ihrer Urgroßmutter fand.": "Clara remembers a small rusty key she found in her great-grandmother's dresser.",
+          "Mit vorsichtigen Händen steckt sie den Schlüssel ins Schloss und dreht ihn langsam um.": "With cautious hands she inserts the key into the lock and turns it slowly.",
+          "Ein leises Knacken ertönt, woraufhin sich der schwere Holzdeckel mit einem Knarren öffnet.": "A quiet click sounds, whereupon the heavy wooden lid opens with a creak.",
+          "Im Inneren der Schatulle liegen stapelweise vergilbte Briefe und handgeschriebene Tagebücher.": "Inside the casket lie stacks of yellowed letters and handwritten diaries.",
+          "Die elegant geschwungene Sütterlin-Handschrift strotzt vor historischen Details aus den zwanziger Jahren.": "The elegantly curved Sütterlin handwriting bursts with historical details from the 1920s.",
+          "Besonders faszinierend ist ein altes Schwarz-Weiß-Foto einer jungen Frau vor dem Brandenburger Tor.": "Particularly fascinating is an old black-and-white photograph of a young woman in front of the Brandenburg Gate.",
+          "Auf der Rückseite steht in feiner Tinte geschrieben: 'Für immer dein, Berlin 1924'.": "On the reverse side it says written in fine ink: 'Forever yours, Berlin 1924'.",
+          "Clara spürt, wie die Geschichte ihrer eigener Familie plötzlich lebendig wird.": "Clara feels how the history of her own family suddenly comes alive.",
+          "Stundenlang liest sie aufgeregt in den persönlichen Aufzeichnungen ihrer Vorfahren.": "For hours she excitedly reads in the personal notes of her ancestors.",
+          "Sie beschließt, alle Dokumente digital zu scannen und als Familienchronik zu bewahren.": "She decides to digitally scan all documents and preserve them as a family chronicle.",
+          "Diese zufällige Entdeckung bereichert ihr Verständnis für ihre eigene Herkunft nachhaltig.": "This chance discovery permanently enriches her understanding of her own origin."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a2-2",
+    "title": "Der verpasste ICE-Zug nach Frankfurt",
+    "germanTitle": "Der verpasste ICE-Zug nach Frankfurt",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A2",
+    "accentColor": "#4A7C59",
+    "description": "Hard Mode: Eine heikle Verspätung verwandelt sich in eine schicksalhafte Begegnung.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der verpasste ICE-Zug nach Frankfurt",
+        "paragraphs": [
+          [
+            "Simon sprintet unter vollem Körpereinsatz durch die beleuchtete Empfangshalle des Hauptbahnhofs.",
+            "Sein schwerer Aktenkoffer schlägt bei jedem Schritt heftig gegen seine Oberschenkel.",
+            "Er muss unbedingt den Hochgeschwindigkeitszug nach Frankfurt erreichen, um seine Präsentation zu halten.",
+            "Als er schließlich völlig außer Atem auf Gleis sieben eintrifft, schließen sich piepend die Wagentüren.",
+            "Der Zug setzt sich unerbittlich in Bewegung und rollt langsam aus der Halle hinaus.",
+            "Simon lässt enttäuscht den Kopf hängen und fluche leise vor sich hin.",
+            "Ein Blick auf die digitale Abfahrtstafel zeigt, dass der nächste Anschluss erst in anderthalb Stunden fährt.",
+            "Um die Zwangspause sinnvoll zu überbrücken, begibt er sich in ein ruhiges Bahnhofscafé.",
+            "Er bestellt einen doppelten Espresso und öffnet seinen Laptop auf dem Eichentisch.",
+            "Plötzlich spricht ihn eine vertraute Stimme von der Nachbarbank aus an.",
+            "Es ist Hannah, seine ehemals beste Studienkollegin, die er seit vielen Jahren nicht mehr gesehen hat.",
+            "Beide sind überglücklich über das unverhoffte Wiedersehen und tauschen leidenschaftlich Erinnerungen aus.",
+            "Wie sich herausstellt, arbeitet Hannah mittlerweile in derselben Branche und sucht einen Geschäftspartner.",
+            "Nach einem inspirierenden Gespräch vereinbaren sie ein weiterführendes Projekt in der kommenden Woche.",
+            "Als Simon schließlich den späteren Zug betritt, ist er dankbar für die anfängliche Verspätung."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Simon sprintet unter vollem Körpereinsatz durch die beleuchtete Empfangshalle des Hauptbahnhofs.": "Simon sprints with full physical effort through the illuminated concourse of the main station.",
+          "Sein schwerer Aktenkoffer schlägt bei jedem Schritt heftig gegen seine Oberschenkel.": "His heavy briefcase strikes violently against his thighs with every step.",
+          "Er muss unbedingt den Hochgeschwindigkeitszug nach Frankfurt erreichen, um seine Präsentation zu halten.": "He urgently must catch the high-speed train to Frankfurt to deliver his presentation.",
+          "Als er schließlich völlig außer Atem auf Gleis sieben eintrifft, schließen sich piepend die Wagentüren.": "When he finally arrives completely out of breath on platform seven, the train doors close with a beeping noise.",
+          "Der Zug setzt sich unerbittlich in Bewegung und rollt langsam aus der Halle hinaus.": "The train relentlessly sets itself in motion and rolls slowly out of the hall.",
+          "Simon lässt enttäuscht den Kopf hängen und fluche leise vor sich hin.": "Simon disappointedly hangs his head and curses quietly to himself.",
+          "Ein Blick auf die digitale Abfahrtstafel zeigt, dass der nächste Anschluss erst in anderthalb Stunden fährt.": "A glance at the digital departure board shows that the next connection leaves in an hour and a half.",
+          "Um die Zwangspause sinnvoll zu überbrücken, begibt er sich in ein ruhiges Bahnhofscafé.": "To sensibly bridge the forced break, he goes into a quiet station cafe.",
+          "Er bestellt einen doppelten Espresso und öffnet seinen Laptop auf dem Eichentisch.": "He orders a double espresso and opens his laptop on the oak table.",
+          "Plötzlich spricht ihn eine vertraute Stimme von der Nachbarbank aus an.": "Suddenly a familiar voice addresses him from the neighboring bench.",
+          "Es ist Hannah, seine ehemals beste Studienkollegin, die er seit vielen Jahren nicht mehr gesehen hat.": "It is Hannah, his former best university colleague, whom he hasn't seen in many years.",
+          "Beide sind überglücklich über das unverhoffte Wiedersehen und tauschen leidenschaftlich Erinnerungen aus.": "Both are overjoyed about the unexpected reunion and passionately exchange memories.",
+          "Wie sich herausstellt, arbeitet Hannah mittlerweile in derselben Branche und sucht einen Geschäftspartner.": "As it turns out, Hannah now works in the same industry and is looking for a business partner.",
+          "Nach einem inspirierenden Gespräch vereinbaren sie ein weiterführendes Projekt in der kommenden Woche.": "After an inspiring conversation they agree on a follow-up project in the coming week.",
+          "Als Simon schließlich den späteren Zug betritt, ist er dankbar für die anfängliche Verspätung.": "When Simon finally enters the later train, he is grateful for the initial delay."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a2-3",
+    "title": "Der spektakuläre Kunstwettbewerb",
+    "germanTitle": "Der spektakuläre Kunstwettbewerb",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A2",
+    "accentColor": "#4A7C59",
+    "description": "Hard Mode: Leidenschaft für Malerei führt zum unerwarteten Sieg in der Stadtgalerie.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der spektakuläre Kunstwettbewerb",
+        "paragraphs": [
+          [
+            "Seit mehreren Monaten verbringt Nora jede freie Minute in ihrem lichtdurchfluteten Dachatelier.",
+            "Mit großer Hingabe arbeitet sie an einem großformatigen Ölgemälde für den städtischen Nachwuchspreis.",
+            "Das Bild zeigt eine mystische Flusslandschaft bei Nebel im ersten Morgenlicht.",
+            "Sie verwendet kräftige Blau- und Goldtöne, um eine besondere emotionale Tiefe zu erzeugen.",
+            "Am Tag der Abgabe bringt sie das noch leicht feuchte Leinwandwerk vorsichtig zur Galerie.",
+            "Mehr als fünfzig talentierte Künstler aus der ganzen Region haben ihre Exponate eingereicht.",
+            "Am Abend der feierlichen Vernissage drängeln sich hunderte Kunstinteressierte im Ausstellungsraum.",
+            "Nora mischt sich nervös unter die Besucher und lauscht heimlich den Kommentaren der Fachkritiker.",
+            "Schließlich tritt der Vorsitzende der hochkarätigen Jury ans Mikrophon.",
+            "Nach einer kurzen Lobrede verkündet er den Hauptgewinner der diesjährigen Auszeichnung.",
+            "Als Noras Name durch die Lautsprecher hallt, kann sie es vor Erstaunen kaum fassen.",
+            "Das Publikum klatscht begeistert Beifall, während sie sichtlich gerührt auf die Bühne steigt.",
+            "Neben einem Preisgeld erhält sie die Möglichkeit einer eigenen Einzelausstellung im kommenden Jahr.",
+            "Dieser Erfolg bestätigt ihren unermüdlichen Mut, ihrem künstlerischen Traum zu folgen."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Seit mehreren Monaten verbringt Nora jede freie Minute in ihrem lichtdurchfluteten Dachatelier.": "For several months Nora spends every free minute in her light-flooded attic studio.",
+          "Mit großer Hingabe arbeitet sie an einem großformatigen Ölgemälde für den städtischen Nachwuchspreis.": "With great dedication she works on a large-scale oil painting for the municipal youth award.",
+          "Das Bild zeigt eine mystische Flusslandschaft bei Nebel im ersten Morgenlicht.": "The picture shows a mystical river landscape in fog during the first morning light.",
+          "Sie verwendet kräftige Blau- und Goldtöne, um eine besondere emotionale Tiefe zu erzeugen.": "She uses vibrant blue and gold tones to create a special emotional depth.",
+          "Am Tag der Abgabe bringt sie das noch leicht feuchte Leinwandwerk vorsichtig zur Galerie.": "On the day of submission she carefully brings the still slightly damp canvas work to the gallery.",
+          "Mehr als fünfzig talentierte Künstler aus der ganzen Region haben ihre Exponate eingereicht.": "More than fifty talented artists from the entire region have submitted their exhibits.",
+          "Am Abend der feierlichen Vernissage drängeln sich hunderte Kunstinteressierte im Ausstellungsraum.": "On the evening of the festive opening, hundreds of art enthusiasts crowd into the exhibition room.",
+          "Nora mischt sich nervös unter die Besucher und lauscht heimlich den Kommentaren der Fachkritiker.": "Nora nervously mingles with the visitors and secretly listens to the comments of professional critics.",
+          "Schließlich tritt der Vorsitzende der hochkarätigen Jury ans Mikrophon.": "Finally the chairman of the top-class jury steps up to the microphone.",
+          "Nach einer kurzen Lobrede verkündet er den Hauptgewinner der diesjährigen Auszeichnung.": "After a brief encomium he announces the main winner of this year's award.",
+          "Als Noras Name durch die Lautsprecher hallt, kann sie es vor Erstaunen kaum fassen.": "When Nora's name echoes through the speakers, she can hardly grasp it out of astonishment.",
+          "Das Publikum klatscht begeistert Beifall, während sie sichtlich gerührt auf die Bühne steigt.": "The audience applauds enthusiastically while she visibly moved steps onto the stage.",
+          "Neben einem Preisgeld erhält sie die Möglichkeit einer eigenen Einzelausstellung im kommenden Jahr.": "In addition to prize money, she receives the opportunity for her own solo exhibition in the coming year.",
+          "Dieser Erfolg bestätigt ihren unermüdlichen Mut, ihrem künstlerischen Traum zu folgen.": "This success confirms her tireless courage to follow her artistic dream."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a2-4",
+    "title": "Die Reise an die stürmische Ostseeküste",
+    "germanTitle": "Die Reise an die stürmische Ostseeküste",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A2",
+    "accentColor": "#4A7C59",
+    "description": "Hard Mode: Naturwunder, Meeresrauschen und Bernsteinjagd auf Rügen.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Die Reise an die stürmische Ostseeküste",
+        "paragraphs": [
+          [
+            "Familie Richter entschließt sich spontan zu einem Herbsturlaub auf der Ostseeinsel Rügen.",
+            "Die berühmten Kreidefelsen ragen majestätisch aus dem tiefblauen Meer empor.",
+            "Ein frischer, salziger Seewind bläst den Spaziergängern unaufhörlich durch das Haar.",
+            "Am weitläufigen Sandstrand mieten sie einen Wind geschützten Strandkorb.",
+            "Die Kinder suchen aufmerksam im feuchten Spülsaum nach echtem fossilem Bernstein.",
+            "Tatsächlich entdeckt der jüngste Sohn ein leuchtendes gelbes Steinchen im Muschelsand.",
+            "Kreischende Silbermöwen kreisen geschickt in den starken Windböen über der Brandung.",
+            "Nach einem ausgiebigen Fußmarsch kehren sie in eine urige Fischerstube ein.",
+            "Dort bestellen sie fangfrischen Dorsch mit Petersilienkartoffeln und zerlassener Butter.",
+            "Das heiße Essen wärmt ihre durchfrorenen Körper schnell wieder auf.",
+            "Später am Abend beobachten sie fasziniert den blutroten Sonnenuntergang über dem Horizont.",
+            "Die raue Schönheit der Küstennatur hinterlässt einen tiefen Eindruck bei der ganzen Familie.",
+            "Sie versprechen sich gegenseitig, im nächsten Jahr unbedingt wiederzukommen."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Familie Richter entschließt sich spontan zu einem Herbsturlaub auf der Ostseeinsel Rügen.": "The Richter family spontaneously decides on an autumn vacation on the Baltic Sea island of Rügen.",
+          "Die berühmten Kreidefelsen ragen majestätisch aus dem tiefblauen Meer empor.": "The famous chalk cliffs rise majestically out of the deep blue sea.",
+          "Ein frischer, salziger Seewind bläst den Spaziergängern unaufhörlich durch das Haar.": "A fresh, salty sea breeze constantly blows through the walkers' hair.",
+          "Am weitläufigen Sandstrand mieten sie einen Wind geschützten Strandkorb.": "On the expansive sandy beach they rent a beach chair sheltered from the wind.",
+          "Die Kinder suchen aufmerksam im feuchten Spülsaum nach echtem fossilem Bernstein.": "The children attentively search in the damp tide line for genuine fossil amber.",
+          "Tatsächlich entdeckt der jüngste Sohn ein leuchtendes gelbes Steinchen im Muschelsand.": "Indeed, the youngest son discovers a glowing yellow stone in the shell sand.",
+          "Kreischende Silbermöwen kreisen geschickt in den starken Windböen über der Brandung.": "Screeching herring gulls circle skillfully in the strong wind gusts above the surf.",
+          "Nach einem ausgiebigen Fußmarsch kehren sie in eine urige Fischerstube ein.": "After an extensive walk on foot, they drop into a quaint fisherman's tavern.",
+          "Dort bestellen sie fangfrischen Dorsch mit Petersilienkartoffeln und zerlassener Butter.": "There they order freshly caught cod with parsley potatoes and melted butter.",
+          "Das heiße Essen wärmt ihre durchfrorenen Körper schnell wieder auf.": "The hot food quickly warms up their chilled bodies again.",
+          "Später am Abend beobachten sie fasziniert den blutroten Sonnenuntergang über dem Horizont.": "Later in the evening they watch fascinated the blood-red sunset over the horizon.",
+          "Die raue Schönheit der Küstennatur hinterlässt einen tiefen Eindruck bei der ganzen Familie.": "The rugged beauty of the coastal nature leaves a deep impression on the whole family.",
+          "Sie versprechen sich gegenseitig, im nächsten Jahr unbedingt wiederzukommen.": "They promise each other to definitely return next year."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a2-5",
+    "title": "Der nächtliche Sturm über München",
+    "germanTitle": "Der nächtliche Sturm über München",
+    "author": "Antigravity German",
+    "translator": "German Intensive Learning Edition",
+    "level": "A2",
+    "accentColor": "#4A7C59",
+    "description": "Hard Mode: Ein gewaltiges Sommergewitter über den Dächern von Bayern.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der nächtliche Sturm über München",
+        "paragraphs": [
+          [
+            "Nach einer tagelangen Hitzewelle baut sich am späten Abend ein gewaltiges Unwetter auf.",
+            "Dunkle, bedrohliche Gewitterwolken türmen sich schnell über den bayerischen Alpen auf.",
+            "Die Luft wird plötzlich drückend schwer und der Wind frischt rasant auf.",
+            "Erste helle Blitze zucken spektakulär über den nächtlichen Himmel von München.",
+            "Lautes Donnergrollen lässt die Fensterscheiben der alten Altbauwohnungen zittern.",
+            "Ein sintflutartiger Platzregen prasselt heftig auf die ausgetrockneten Straßen nieder.",
+            "Passanten suchen schutzsuchend Zuflucht unter den Vordächern der Geschäfte.",
+            "Innerhalb weniger Minuten verwandeln sich die Rinnsteine in kleine reißende Bäche.",
+            "Sebastian beobachtet das Naturschauspiel fasziniert vom geschützten Balkon aus.",
+            "Der kühle Regen bringt die ersehnte Abkühlung nach den drückenden Sommertagen.",
+            "Nach etwa einer Stunde lässt das Unwetter langsam nach und zieht weiter nach Osten.",
+            "Ein frischer, sauberer Duft von feuchter Erde zieht durch die geöffneten Fenster.",
+            "Die Stadt erwacht am nächsten Morgen in neugewonnener Frische."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Nach einer tagelangen Hitzewelle baut sich am späten Abend ein gewaltiges Unwetter auf.": "After a day-long heatwave a massive thunderstorm builds up in the late evening.",
+          "Dunkle, bedrohliche Gewitterwolken türmen sich schnell über den bayerischen Alpen auf.": "Dark, threatening thunderstorm clouds stack up rapidly over the Bavarian Alps.",
+          "Die Luft wird plötzlich drückend schwer und der Wind frischt rasant auf.": "The air suddenly becomes oppressively heavy and the wind refreshes rapidly.",
+          "Erste helle Blitze zucken spektakulär über den nächtlichen Himmel von München.": "First bright flashes of lightning twitch spectacularly across the night sky of Munich.",
+          "Lautes Donnergrollen lässt die Fensterscheiben der alten Altbauwohnungen zittern.": "Loud rumbling thunder makes the windowpanes of old period apartments tremble.",
+          "Ein sintflutartiger Platzregen prasselt heftig auf die ausgetrockneten Straßen nieder.": "A torrential downpour rattles violently down onto the dried-up streets.",
+          "Passanten suchen schutzsuchend Zuflucht unter den Vordächern der Geschäfte.": "Passersby seeking shelter take refuge beneath the storefront awnings.",
+          "Innerhalb weniger Minuten verwandeln sich die Rinnsteine in kleine reißende Bäche.": "Within a few minutes the gutters transform into small rushing streams.",
+          "Sebastian beobachtet das Naturschauspiel fasziniert vom geschützten Balkon aus.": "Sebastian watches the natural spectacle fascinated from his sheltered balcony.",
+          "Der kühle Regen bringt die ersehnte Abkühlung nach den drückenden Sommertagen.": "The cool rain brings the longed-for cooling after the oppressive summer days.",
+          "Nach etwa einer Stunde lässt das Unwetter langsam nach und zieht weiter nach Osten.": "After about an hour the thunderstorm slowly subsides and moves further east.",
+          "Ein frischer, sauberer Duft von feuchter Erde zieht durch die geöffneten Fenster.": "A fresh, clean scent of damp earth wafts through the open windows.",
+          "Die Stadt erwacht am nächsten Morgen in neugewonnener Frische.": "The city awakens the next morning in newly gained freshness."
+        }
+      }
+    ]
+  },
+  {
+    "id": "goethe-1",
+    "title": "Familie, Herkunft & Vorstellung",
+    "germanTitle": "Familie, Herkunft & Vorstellung",
+    "author": "Goethe Exam Master Edition",
+    "translator": "Goethe Exam Master Edition",
+    "level": "Goethe A1/A2",
+    "accentColor": "#2563EB",
+    "description": "Goethe Vocab: Vorstellen, Herkunft, Alter, Familie, Berufe und Eigenschaften.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Familie, Herkunft & Vorstellung",
+        "paragraphs": [
+          [
+            "Mein Name ist Maximilian und ich bin dreißig Jahre alt.",
+            "Ich komme ursprünglich aus Deutschland, aber ich wohne seit drei Jahren in Berlin.",
+            "Ich bin verheiratet und habe zwei Kinder, einen Sohn und eine kleine Tochter.",
+            "Mein Sohn heißt Paul und geht bereits in die Grundschule.",
+            "Meine Frau Elena stammt aus Spanien und arbeitet als Ingenieurin bei einer großen Firma.",
+            "Ich selbst bin Lehrer von Beruf und unterrichte Deutsch und Geschichte an einem Gymnasium.",
+            "Meine Eltern leben in einem ruhigen Dorf in Süddeutschland.",
+            "Mein Vater ist bereits Rentner und arbeitet leidenschaftlich gerne im Garten.",
+            "Meine Mutter ist Ärztin in einer Praxis und hilft vielen Menschen.",
+            "Ich habe auch eine jüngere Schwester, die in München Medizin studiert.",
+            "Am Wochenende besuchen wir oft unsere Verwandten auf dem Land.",
+            "Wir sprechen Deutsch und Spanisch zu Hause, damit die Kinder beide Sprachen lernen.",
+            "Meine Familie ist mir das Wichtigste in meinem Leben.",
+            "Wir haben auch ein Haustier, einen kleinen schwarzen Hund namens Balu.",
+            "Balu ist sehr freundlich und spielt stundenlang mit den Kindern im Garten.",
+            "In den Schulferien reisen wir gemeinsam nach Spanien, um die Großeltern zu besuchen.",
+            "Die Kinder freuen sich immer riesig auf das warme Meer und den Strand.",
+            "Es ist schön, eine so internationale und liebevolle Familie zu haben.",
+            "Abends sitzen wir zusammen am Esstisch und erzählen von unserem Tag.",
+            "Diese gemeinsamen Momente geben mir viel Energie für die Woche.",
+            "Ich bin sehr dankbar für mein glückliches Familienleben."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Mein Name ist Maximilian und ich bin dreißig Jahre alt.": "My name is Maximilian and I am thirty years old.",
+          "Ich komme ursprünglich aus Deutschland, aber ich wohne seit drei Jahren in Berlin.": "I originally come from Germany, but I have been living in Berlin for three years.",
+          "Ich bin verheiratet und habe zwei Kinder, einen Sohn und eine kleine Tochter.": "I am married and have two children, a son and a little daughter.",
+          "Mein Sohn heißt Paul und geht bereits in die Grundschule.": "My son is named Paul and already goes to elementary school.",
+          "Meine Frau Elena stammt aus Spanien und arbeitet als Ingenieurin bei einer großen Firma.": "My wife Elena originates from Spain and works as an engineer at a large company.",
+          "Ich selbst bin Lehrer von Beruf und unterrichte Deutsch und Geschichte an einem Gymnasium.": "I myself am a teacher by profession and teach German and history at a high school.",
+          "Meine Eltern leben in einem ruhigen Dorf in Süddeutschland.": "My parents live in a quiet village in southern Germany.",
+          "Mein Vater ist bereits Rentner und arbeitet leidenschaftlich gerne im Garten.": "My father is already a pensioner and enjoys working in the garden passionately.",
+          "Meine Mutter ist Ärztin in einer Praxis und hilft vielen Menschen.": "My mother is a doctor in a practice and helps many people.",
+          "Ich habe auch eine jüngere Schwester, die in München Medizin studiert.": "I also have a younger sister who studies medicine in Munich.",
+          "Am Wochenende besuchen wir oft unsere Verwandten auf dem Land.": "On the weekend we often visit our relatives in the countryside.",
+          "Wir sprechen Deutsch und Spanisch zu Hause, damit die Kinder beide Sprachen lernen.": "We speak German and Spanish at home so that the children learn both languages.",
+          "Meine Familie ist mir das Wichtigste in meinem Leben.": "My family is the most important thing in my life to me.",
+          "Wir haben auch ein Haustier, einen kleinen schwarzen Hund namens Balu.": "We also have a pet, a small black dog named Balu.",
+          "Balu ist sehr freundlich und spielt stundenlang mit den Kindern im Garten.": "Balu is very friendly and plays for hours with the children in the garden.",
+          "In den Schulferien reisen wir gemeinsam nach Spanien, um die Großeltern zu besuchen.": "During the school holidays we travel together to Spain to visit the grandparents.",
+          "Die Kinder freuen sich immer riesig auf das warme Meer und den Strand.": "The children are always hugely looking forward to the warm sea and the beach.",
+          "Es ist schön, eine so internationale und liebevolle Familie zu haben.": "It is nice to have such an international and loving family.",
+          "Abends sitzen wir zusammen am Esstisch und erzählen von unserem Tag.": "In the evening we sit together at the dining table and talk about our day.",
+          "Diese gemeinsamen Momente geben mir viel Energie für die Woche.": "These shared moments give me a lot of energy for the week.",
+          "Ich bin sehr dankbar für mein glückliches Familienleben.": "I am very grateful for my happy family life."
+        }
+      }
+    ]
+  },
+  {
+    "id": "goethe-2",
+    "title": "Wohnung, Möbel & Mietvertrag",
+    "germanTitle": "Wohnung, Möbel & Mietvertrag",
+    "author": "Goethe Exam Master Edition",
+    "translator": "Goethe Exam Master Edition",
+    "level": "Goethe A1/A2",
+    "accentColor": "#2563EB",
+    "description": "Goethe Vocab: Wohnungssuche, Miete, Zimmer, Möbel, Hausordnung & Umzug.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Wohnung, Möbel & Mietvertrag",
+        "paragraphs": [
+          [
+            "Sarah sucht seit zwei Monaten eine neue Wohnung im Stadtzentrum.",
+            "Gestern hat sie endlich den Mietvertrag für eine helle Drei-Zimmer-Wohnung unterschrieben.",
+            "Die Wohnung liegt im zweiten Stock eines schönen Altbaus mit Balkon.",
+            "Die Monatsmiete beträgt achthundert Euro zuzüglich Nebenkosten für Heizung und Wasser.",
+            "Das Wohnzimmer ist sehr geräumig und hat großes Parkett am Boden.",
+            "Im Schlafzimmer baut Sarah einen großen Kleiderschrank und ein gemütliches Doppelbett auf.",
+            "Die Küche ist bereits komplett eingerichtet mit Herd, Kühlschrank und Spülmaschine.",
+            "Im Badezimmer gibt es eine moderne Dusche, ein Waschbecken und einen großen Spiegel.",
+            "Auf dem kleinen Balkon stellt Sarah zwei Holzstühle und einen runden Tisch auf.",
+            "Dort pflanzt sie rote Geranien und frische Kräuter in Blumentöpfe.",
+            "Am Samstag helfen ihr drei gute Freunde beim schwierigen Umzug.",
+            "Sie tragen schwere Kartons und Möbelstücke die vielen Treppen hinauf.",
+            "Als Dankeschön bestellt Sarah Pizza für alle Helfer.",
+            "Die Hausordnung schreibt vor, dass ab zweiundzwanzig Uhr Nachtruhe herrscht.",
+            "Die Nachbarn im Haus sind alle sehr freundlich und hilfsbereit.",
+            "Der Vermieter hat ihr auch einen Schlüssel für den kühlen Keller übergeben.",
+            "Dort kann sie ihr Fahrrad und nicht benötigte Kartons sicher abstellen.",
+            "Sarah fühlt sich in ihrer neuen Umgebung von Anfang an sehr wohl.",
+            "Nächste Woche veranstaltet sie eine kleine Einweihungsparty für ihre Freunde.",
+            "Sie freut sich darauf, ihr schönes neues Zuhause zu zeigen.",
+            "Wohnen in der Stadt macht ihr große Freude."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Sarah sucht seit zwei Monaten eine neue Wohnung im Stadtzentrum.": "Sarah has been looking for a new apartment in the city center for two months.",
+          "Gestern hat sie endlich den Mietvertrag für eine helle Drei-Zimmer-Wohnung unterschrieben.": "Yesterday she finally signed the lease contract for a bright three-room apartment.",
+          "Die Wohnung liegt im zweiten Stock eines schönen Altbaus mit Balkon.": "The apartment is located on the second floor of a beautiful period building with a balcony.",
+          "Die Monatsmiete beträgt achthundert Euro zuzüglich Nebenkosten für Heizung und Wasser.": "The monthly rent amounts to eight hundred euros plus utility costs for heating and water.",
+          "Das Wohnzimmer ist sehr geräumig und hat großes Parkett am Boden.": "The living room is very spacious and has large parquet flooring.",
+          "Im Schlafzimmer baut Sarah einen großen Kleiderschrank und ein gemütliches Doppelbett auf.": "In the bedroom Sarah sets up a large wardrobe and a cozy double bed.",
+          "Die Küche ist bereits komplett eingerichtet mit Herd, Kühlschrank und Spülmaschine.": "The kitchen is already fully furnished with stove, refrigerator, and dishwasher.",
+          "Im Badezimmer gibt es eine moderne Dusche, ein Waschbecken und einen großen Spiegel.": "In the bathroom there is a modern shower, a washbasin, and a large mirror.",
+          "Auf dem kleinen Balkon stellt Sarah zwei Holzstühle und einen runden Tisch auf.": "On the small balcony Sarah sets up two wooden chairs and a round table.",
+          "Dort pflanzt sie rote Geranien und frische Kräuter in Blumentöpfe.": "There she plants red geraniums and fresh herbs in flower pots.",
+          "Am Samstag helfen ihr drei gute Freunde beim schwierigen Umzug.": "On Saturday three good friends help her with the difficult move.",
+          "Sie tragen schwere Kartons und Möbelstücke die vielen Treppen hinauf.": "They carry heavy boxes and pieces of furniture up the many stairs.",
+          "Als Dankeschön bestellt Sarah Pizza für alle Helfer.": "As a thank-you, Sarah orders pizza for all helpers.",
+          "Die Hausordnung schreibt vor, dass ab zweiundzwanzig Uhr Nachtruhe herrscht.": "The house rules dictate that quiet hours prevail from ten o'clock at night.",
+          "Die Nachbarn im Haus sind alle sehr freundlich und hilfsbereit.": "The neighbors in the building are all very friendly and helpful.",
+          "Der Vermieter hat ihr auch einen Schlüssel für den kühlen Keller übergeben.": "The landlord also handed her a key for the cool cellar.",
+          "Dort kann sie ihr Fahrrad und nicht benötigte Kartons sicher abstellen.": "There she can safely park her bicycle and unneeded boxes.",
+          "Sarah fühlt sich in ihrer neuen Umgebung von Anfang an sehr wohl.": "Sarah feels very comfortable in her new environment right from the start.",
+          "Nächste Woche veranstaltet sie eine kleine Einweihungsparty für ihre Freunde.": "Next week she is hosting a small housewarming party for her friends.",
+          "Sie freut sich darauf, ihr schönes neues Zuhause zu zeigen.": "She looks forward to showing her beautiful new home.",
+          "Wohnen in der Stadt macht ihr große Freude.": "Living in the city brings her great joy."
+        }
+      }
+    ]
+  },
+  {
+    "id": "goethe-3",
+    "title": "Tagesablauf, Arbeit & Büro",
+    "germanTitle": "Tagesablauf, Arbeit & Büro",
+    "author": "Goethe Exam Master Edition",
+    "translator": "Goethe Exam Master Edition",
+    "level": "Goethe A1/A2",
+    "accentColor": "#2563EB",
+    "description": "Goethe Vocab: Uhrzeiten, Büroalltag, Termine, E-Mails, Besprechungen & Feierabend.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Tagesablauf, Arbeit & Büro",
+        "paragraphs": [
+          [
+            "Der Wecker von Martin klingelt jeden Morgen pünktlich um viertel vor sechs.",
+            "Er steht sofort auf, duscht warm und zieht seinen grauen Anzug an.",
+            "Nach einem schnellen Frühstück verlässt er das Haus und nimmt die Straßenbahn.",
+            "Um kurz vor acht Uhr trifft er in seinem Büro in der Innenstadt ein.",
+            "Martin arbeitet als Buchhalter in einem internationalen Handelsunternehmen.",
+            "Zuerst schaltet er seinen Computer ein und liest die eingegangenen E-Mails.",
+            "Um neun Uhr findet die tägliche Teambesprechung im Konferenzraum statt.",
+            "Die Kollegen besprechen wichtige Projekte, Termine und neue Kundenaufträge.",
+            "Martin macht sich sorgfältig Notizen in seinem Notizbuch.",
+            "Von zwölf bis dreizehn Uhr macht das gesamte Team eine gemeinsame Mittagspause.",
+            "Sie gehen zusammen in die Kantine und essen ein warmes Tagesgericht.",
+            "Am Nachmittag schreibt Martin Rechnungen und führt wichtige Telefonate.",
+            "Er druckt Formulare aus und ordnet sie in blaue Aktenordner ein.",
+            "Um siebzehn Uhr macht Martin schließlich Feierabend und schließt sein Büro ab.",
+            "Er fährt mit dem Fahrrad nach Hause, um sich sportlich zu bewegen.",
+            "Abends kocht er gemeinsam mit seiner Freundin ein gesundes Abendessen.",
+            "Danach entspannt er sich auf der Couch beim Lesen eines spannenden Buchs.",
+            "Um zweiundzwanzig Uhr geht Martin zu Bett, um ausreichend Schlaf zu bekommen.",
+            "Ein strukturierter Tagesablauf hilft ihm, beruflich erfolgreich zu sein.",
+            "Er mag seine Arbeit und schätzt das gute Betriebsklima sehr."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Der Wecker von Martin klingelt jeden Morgen pünktlich um viertel vor sechs.": "Martin's alarm clock rings every morning punctually at a quarter to six.",
+          "Er steht sofort auf, duscht warm und zieht seinen grauen Anzug an.": "He gets up immediately, takes a warm shower, and puts on his gray suit.",
+          "Nach einem schnellen Frühstück verlässt er das Haus und nimmt die Straßenbahn.": "After a quick breakfast he leaves the house and takes the tram.",
+          "Um kurz vor acht Uhr trifft er in seinem Büro in der Innenstadt ein.": "At shortly before eight o'clock he arrives at his office in the city center.",
+          "Martin arbeitet als Buchhalter in einem internationalen Handelsunternehmen.": "Martin works as an accountant in an international trading company.",
+          "Zuerst schaltet er seinen Computer ein und liest die eingegangenen E-Mails.": "First he turns on his computer and reads the incoming emails.",
+          "Um neun Uhr findet die tägliche Teambesprechung im Konferenzraum statt.": "At nine o'clock the daily team meeting takes place in the conference room.",
+          "Die Kollegen besprechen wichtige Projekte, Termine und neue Kundenaufträge.": "The colleagues discuss important projects, deadlines, and new customer orders.",
+          "Martin macht sich sorgfältig Notizen in seinem Notizbuch.": "Martin carefully makes notes in his notebook.",
+          "Von zwölf bis dreizehn Uhr macht das gesamte Team eine gemeinsame Mittagspause.": "From twelve to one o'clock the whole team takes a shared lunch break.",
+          "Sie gehen zusammen in die Kantine und essen ein warmes Tagesgericht.": "They go together to the cafeteria and eat a warm daily special.",
+          "Am Nachmittag schreibt Martin Rechnungen und führt wichtige Telefonate.": "In the afternoon Martin writes invoices and conducts important phone calls.",
+          "Er druckt Formulare aus und ordnet sie in blaue Aktenordner ein.": "He prints out forms and files them into blue binders.",
+          "Um siebzehn Uhr macht Martin schließlich Feierabend und schließt sein Büro ab.": "At five o'clock Martin finally finishes work and locks his office.",
+          "Er fährt mit dem Fahrrad nach Hause, um sich sportlich zu bewegen.": "He rides home by bicycle to get some exercise.",
+          "Abends kocht er gemeinsam mit seiner Freundin ein gesundes Abendessen.": "In the evening he cooks a healthy dinner together with his girlfriend.",
+          "Danach entspannt er sich auf der Couch beim Lesen eines spannenden Buchs.": "Afterwards he relaxes on the couch reading an exciting book.",
+          "Um zweiundzwanzig Uhr geht Martin zu Bett, um ausreichend Schlaf zu bekommen.": "At ten o'clock Martin goes to bed to get sufficient sleep.",
+          "Ein strukturierter Tagesablauf hilft ihm, beruflich erfolgreich zu sein.": "A structured daily routine helps him be professionally successful.",
+          "Er mag seine Arbeit und schätzt das gute Betriebsklima sehr.": "He likes his work and appreciates the good working atmosphere very much."
+        }
+      }
+    ]
+  },
+  {
+    "id": "goethe-4",
+    "title": "Essen, Trinken & Kochen",
+    "germanTitle": "Essen, Trinken & Kochen",
+    "author": "Goethe Exam Master Edition",
+    "translator": "Goethe Exam Master Edition",
+    "level": "Goethe A1/A2",
+    "accentColor": "#2563EB",
+    "description": "Goethe Vocab: Lebensmittel, Rezepte, Geschmack, Kochen & Restaurantbesuch.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Essen, Trinken & Kochen",
+        "paragraphs": [
+          [
+            "Kochen ist eine große Leidenschaft von Christian und seiner Frau Susanne.",
+            "Am Wochenendmarkt kaufen sie frische Zutaten aus der Region ein.",
+            "Sie kaufen knackiges Gemüse, Bio-Fleisch, frische Kräuter und Olivenöl.",
+            "Heute Abend haben sie vier Freunde zu einem dreigängigen Menü eingeladen.",
+            "Als Vorspeise bereitet Susanne eine cremige Kürbissuppe mit Röstbrot zu.",
+            "Christian schält Kartoffeln und schneidet Zwiebeln für den Hauptgang.",
+            "Er brät saftiges Rinderfilet in der heißen Pfanne an.",
+            "Dazu gibt es frischen Spargel und eine hausgemachte Sauce Hollandaise.",
+            "Der Duft von Gewürzen und gebratenem Fleisch erfüllt die ganze Küche.",
+            "Um neunzehn Uhr treffen die Gäste pünktlich mit einer Flasche Rotwein ein.",
+            "Alle setzen sich an den schön dekorierten Esstisch im Wohnzimmer.",
+            "Christian schenkt Wein ein und wünscht allen einen guten Appetit.",
+            "Die Gäste loben das schmackhafte Essen und die tolle Präsentation.",
+            "Zum Nachtisch serviert Susanne süßes Vanilleeis mit heißen Himbeeren.",
+            "Alle sind absolut begeistert von den kulinischen Künsten der Gastgeber.",
+            "Nach dem Essen trinken sie Espresso und unterhalten sich bestens.",
+            "Gesunde Ernährung und gutes Essen verbinden Menschen auf schöne Weise.",
+            "Christian wäscht am Ende das Geschirr ab und räumt die Küche auf.",
+            "Es war ein rundum gelungener und schmackhafter Abend."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Kochen ist eine große Leidenschaft von Christian und seiner Frau Susanne.": "Cooking is a great passion of Christian and his wife Susanne.",
+          "Am Wochenendmarkt kaufen sie frische Zutaten aus der Region ein.": "At the weekend market they buy fresh ingredients from the region.",
+          "Sie kaufen knackiges Gemüse, Bio-Fleisch, frische Kräuter und Olivenöl.": "They buy crisp vegetables, organic meat, fresh herbs, and olive oil.",
+          "Heute Abend haben sie vier Freunde zu einem dreigängigen Menü eingeladen.": "Tonight they invited four friends for a three-course meal.",
+          "Als Vorspeise bereitet Susanne eine cremige Kürbissuppe mit Röstbrot zu.": "As a starter Susanne prepares a creamy pumpkin soup with toasted bread.",
+          "Christian schält Kartoffeln und schneidet Zwiebeln für den Hauptgang.": "Christian peels potatoes and chops onions for the main course.",
+          "Er brät saftiges Rinderfilet in der heißen Pfanne an.": "He sears juicy beef tenderloin in the hot pan.",
+          "Dazu gibt es frischen Spargel und eine hausgemachte Sauce Hollandaise.": "With it there is fresh asparagus and a homemade Hollandaise sauce.",
+          "Der Duft von Gewürzen und gebratenem Fleisch erfüllt die ganze Küche.": "The scent of spices and roasted meat fills the whole kitchen.",
+          "Um neunzehn Uhr treffen die Gäste pünktlich mit einer Flasche Rotwein ein.": "At seven o'clock the guests arrive punctually with a bottle of red wine.",
+          "Alle setzen sich an den schön dekorierten Esstisch im Wohnzimmer.": "Everyone sits down at the beautifully decorated dining table in the living room.",
+          "Christian schenkt Wein ein und wünscht allen einen guten Appetit.": "Christian pours wine and wishes everyone bon appétit.",
+          "Die Gäste loben das schmackhafte Essen und die tolle Präsentation.": "The guests praise the tasty food and great presentation.",
+          "Zum Nachtisch serviert Susanne süßes Vanilleeis mit heißen Himbeeren.": "For dessert Susanne serves sweet vanilla ice cream with hot raspberries.",
+          "Alle sind absolut begeistert von den kulinischen Künsten der Gastgeber.": "Everyone is absolutely thrilled by the culinary skills of the hosts.",
+          "Nach dem Essen trinken sie Espresso und unterhalten sich bestens.": "After the meal they drink espresso and entertain themselves wonderfully.",
+          "Gesunde Ernährung und gutes Essen verbinden Menschen auf schöne Weise.": "Healthy nutrition and good food connect people in a beautiful way.",
+          "Christian wäscht am Ende das Geschirr ab und räumt die Küche auf.": "Christian washes the dishes in the end and tidies up the kitchen.",
+          "Es war ein rundum gelungener und schmackhafter Abend.": "It was an all-around successful and tasty evening."
+        }
+      }
+    ]
+  },
+  {
+    "id": "goethe-5",
+    "title": "Einkaufen, Kleidung & Mode",
+    "germanTitle": "Einkaufen, Kleidung & Mode",
+    "author": "Goethe Exam Master Edition",
+    "translator": "Goethe Exam Master Edition",
+    "level": "Goethe A1/A2",
+    "accentColor": "#2563EB",
+    "description": "Goethe Vocab: Kaufhaus, Kleidung, Größen, Anprobieren, Rabatte & Bezahlen.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Einkaufen, Kleidung & Mode",
+        "paragraphs": [
+          [
+            "Laura möchte sich neue Kleidung für die bevorstehende Wintersaison kaufen.",
+            "Sie fährt zusammen mit ihrer besten Freundin in die große Einkaufsstraße.",
+            "Im Kaufhaus gehen sie direkt in die Damenabteilung im ersten Stock.",
+            "Laura sucht einen warmen Mantel, einen Wollpullover und eine schwarze Hose.",
+            "Eine freundliche Verkäuferin bietet sofort ihre fachkundige Hilfe an.",
+            "Laura wählt einen eleganten roten Mantel in der Konfektionsgröße 38.",
+            "Sie geht in die Umkleidekabine, um das Kleidungsstück anzuprobieren.",
+            "Der Mantel passt perfekt und sieht äußerst schick aus.",
+            "Zusätzlich findet sie einen passenden Schal und weiche Lederhandschuhe.",
+            "Heute gibt es Sonderangebote und Rabatte von zwanzig Prozent auf Wintersachen.",
+            "Laura freut sich sehr über den reduzierten Preis an der Kasse.",
+            "Sie bezahlt die Ware kontaktlos mit ihrer EC-Karte.",
+            "Die Verkäuferin packt die Einkäufe in eine große Papiertüte.",
+            "Danach gehen die beiden Freundinnen noch in ein Schuhgeschäft.",
+            "Laura probiert bequeme braune Stiefel aus echtem Leder an.",
+            "Auch die Stiefel kauft sie, weil sie so bequem zu tragen sind.",
+            "Zufrieden und bepackt mit Einkaufstaschen setzen sie sich in ein Café.",
+            "Ein erfolgreicher Einkaufsbummel macht riesigen Spaß.",
+            "Laura ist bestens gerüstet für die kalten Wintertage."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Laura möchte sich neue Kleidung für die bevorstehende Wintersaison kaufen.": "Laura wants to buy new clothing for the upcoming winter season.",
+          "Sie fährt zusammen mit ihrer besten Freundin in die große Einkaufsstraße.": "She drives together with her best friend to the large shopping street.",
+          "Im Kaufhaus gehen sie direkt in die Damenabteilung im ersten Stock.": "In the department store they go directly to the women's department on the first floor.",
+          "Laura sucht einen warmen Mantel, einen Wollpullover und eine schwarze Hose.": "Laura is looking for a warm coat, a wool sweater, and black pants.",
+          "Eine freundliche Verkäuferin bietet sofort ihre fachkundige Hilfe an.": "A friendly saleswoman immediately offers her expert assistance.",
+          "Laura wählt einen eleganten roten Mantel in der Konfektionsgröße 38.": "Laura chooses an elegant red coat in clothing size 38.",
+          "Sie geht in die Umkleidekabine, um das Kleidungsstück anzuprobieren.": "She goes into the fitting room to try on the garment.",
+          "Der Mantel passt perfekt und sieht äußerst schick aus.": "The coat fits perfectly and looks extremely chic.",
+          "Zusätzlich findet sie einen passenden Schal und weiche Lederhandschuhe.": "Additionally she finds a matching scarf and soft leather gloves.",
+          "Heute gibt es Sonderangebote und Rabatte von zwanzig Prozent auf Wintersachen.": "Today there are special offers and discounts of twenty percent on winter items.",
+          "Laura freut sich sehr über den reduzierten Preis an der Kasse.": "Laura is very happy about the reduced price at the register.",
+          "Sie bezahlt die Ware kontaktlos mit ihrer EC-Karte.": "She pays for the merchandise contactlessly with her debit card.",
+          "Die Verkäuferin packt die Einkäufe in eine große Papiertüte.": "The saleswoman packs the purchases into a large paper bag.",
+          "Danach gehen die beiden Freundinnen noch in ein Schuhgeschäft.": "Afterwards the two female friends also go into a shoe store.",
+          "Laura probiert bequeme braune Stiefel aus echtem Leder an.": "Laura tries on comfortable brown boots made of genuine leather.",
+          "Auch die Stiefel kauft sie, weil sie so bequem zu tragen sind.": "She buys the boots as well because they are so comfortable to wear.",
+          "Zufrieden und bepackt mit Einkaufstaschen setzen sie sich in ein Café.": "Satisfied and laden with shopping bags they sit down in a cafe.",
+          "Ein erfolgreicher Einkaufsbummel macht riesigen Spaß.": "A successful shopping spree is huge fun.",
+          "Laura ist bestens gerüstet für die kalten Wintertage.": "Laura is ideally prepared for the cold winter days."
+        }
+      }
+    ]
+  },
+  {
+    "id": "goethe-6",
+    "title": "Reisen, Verkehr & Wegbeschreibung",
+    "germanTitle": "Reisen, Verkehr & Wegbeschreibung",
+    "author": "Goethe Exam Master Edition",
+    "translator": "Goethe Exam Master Edition",
+    "level": "Goethe A1/A2",
+    "accentColor": "#2563EB",
+    "description": "Goethe Vocab: Bahnhof, Fahrkarten, Verpätung, Flughafen & Orientierung.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Reisen, Verkehr & Wegbeschreibung",
+        "paragraphs": [
+          [
+            "Tobias plant eine Urlaubsreise mit der Bahn durch ganz Deutschland.",
+            "Er bucht seine Fahrkarten im Internet und druckt das Ticket aus.",
+            "Am Tag der Abreise fährt er mit dem Taxi zum Hauptbahnhof.",
+            "Die Anzeigetafel meldet leider zehn Minuten Verspätung wegen einer Störung.",
+            "Tobias wartet geduldig auf dem Bahnsteig und hört die Durchsagen.",
+            "Als der Zug schließlich einfährt, steigt er zügig mit seinem Koffer ein.",
+            "Der Schaffner kontrolliert freundlich seine Fahrkarte und den Ausweis.",
+            "In Dresden kommt Tobias am späten Nachmittag wohlbehalten an.",
+            "Am Bahnhof fragt er einen Passanten nach dem Weg zum Hotel.",
+            "Der Mann erklärt freundlich: Gehen Sie geradeaus und biegen Sie links ab.",
+            "Nach wenigen Metern sehen Sie das Hotel auf der rechten Seite.",
+            "Tobias bedankt sich herzlich für die genaue Wegbeschreibung.",
+            "Er checkt an der Rezeption ein und bekommt den Zimmerschlüssel.",
+            "Sein Zimmer befindet sich im vierten Stock mit Blick auf die Elbe.",
+            "Reisen mit öffentlichen Verkehrsmitteln ist umweltfreundlich und bequem.",
+            "Tobias freut sich auf die Besichtigung der historischen Altstadt.",
+            "Morgen nimmt er an einer geführten Stadtrundfahrt teil.",
+            "Er genießt es, neue Städte und Kulturen kennenzulernen."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Tobias plant eine Urlaubsreise mit der Bahn durch ganz Deutschland.": "Tobias plans a vacation trip by train through all of Germany.",
+          "Er bucht seine Fahrkarten im Internet und druckt das Ticket aus.": "He books his tickets on the internet and prints out the ticket.",
+          "Am Tag der Abreise fährt er mit dem Taxi zum Hauptbahnhof.": "On the day of departure he rides by taxi to the main train station.",
+          "Die Anzeigetafel meldet leider zehn Minuten Verspätung wegen einer Störung.": "Unfortunately the display board reports ten minutes delay due to a disruption.",
+          "Tobias wartet geduldig auf dem Bahnsteig und hört die Durchsagen.": "Tobias waits patiently on the platform and listens to the announcements.",
+          "Als der Zug schließlich einfährt, steigt er zügig mit seinem Koffer ein.": "When the train finally pulls in, he gets in swiftly with his suitcase.",
+          "Der Schaffner kontrolliert freundlich seine Fahrkarte und den Ausweis.": "The conductor friendly checks his ticket and ID.",
+          "In Dresden kommt Tobias am späten Nachmittag wohlbehalten an.": "In Dresden Tobias arrives safe and sound in the late afternoon.",
+          "Am Bahnhof fragt er einen Passanten nach dem Weg zum Hotel.": "At the station he asks a passerby for directions to the hotel.",
+          "Der Mann erklärt freundlich: Gehen Sie geradeaus und biegen Sie links ab.": "The man explains kindly: Go straight ahead and turn left.",
+          "Nach wenigen Metern sehen Sie das Hotel auf der rechten Seite.": "After a few meters you will see the hotel on the right side.",
+          "Tobias bedankt sich herzlich für die genaue Wegbeschreibung.": "Tobias thanks warmly for the precise directions.",
+          "Er checkt an der Rezeption ein und bekommt den Zimmerschlüssel.": "He checks in at the reception and gets the room key.",
+          "Sein Zimmer befindet sich im vierten Stock mit Blick auf die Elbe.": "His room is located on the fourth floor with a view of the Elbe.",
+          "Reisen mit öffentlichen Verkehrsmitteln ist umweltfreundlich und bequem.": "Traveling by public transport is environmentally friendly and comfortable.",
+          "Tobias freut sich auf die Besichtigung der historischen Altstadt.": "Tobias looks forward to sightseeing in the historic old town.",
+          "Morgen nimmt er an einer geführten Stadtrundfahrt teil.": "Tomorrow he is participating in a guided city tour.",
+          "Er genießt es, neue Städte und Kulturen kennenzulernen.": "He enjoys getting to know new cities and cultures."
+        }
+      }
+    ]
+  },
+  {
+    "id": "goethe-7",
+    "title": "Gesundheit, Arzt & Apotheke",
+    "germanTitle": "Gesundheit, Arzt & Apotheke",
+    "author": "Goethe Exam Master Edition",
+    "translator": "Goethe Exam Master Edition",
+    "level": "Goethe A1/A2",
+    "accentColor": "#2563EB",
+    "description": "Goethe Vocab: Körperteile, Krankheit, Arzttermin, Rezept & Medikamente.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Gesundheit, Arzt & Apotheke",
+        "paragraphs": [
+          [
+            "Stefan wacht am Morgen mit starken Kopfschmerzen und Halsschmerzen auf.",
+            "Er misst seine Körpertemperatur und stellt fest, dass er Fieber hat.",
+            "Sofort ruft er in der Hausarztpraxis an, um einen Termin zu vereinbaren.",
+            "Die Arzthelferin sagt, er könne um zehn Uhr vorbeikommen.",
+            "Im Warteraum sitzen mehrere Patienten, die leise miteinander sprechen.",
+            "Nach kurzer Zeit wird Stefan in das Behandlungszimmer gerufen.",
+            "Der Arzt untersucht gründlich seinen Hals, hört die Lunge ab und misst Blutdruck.",
+            "Die Diagnose lautet: Eine grippale Erkältung durch Infektion.",
+            "Der Arzt verschreibt ihm Medikamente und schreibt ihn für drei Tage krank.",
+            "Er rät Stefan, viel heißen Tee zu trinken und Bettruhe einzuhalten.",
+            "Mit dem Rezept geht Stefan direkt in die nahegelegene Apotheke.",
+            "Die Apothekerin erklärt ihm genau die Einnahme der Tabletten und des Hustensafts.",
+            "Stefan kauft zusätzlich noch Schmerzmittel und Taschentücher.",
+            "Zuhause legt er sich sofort ins warme Bett und ruht sich aus.",
+            "Er trinkt Kamillentee mit Honig und schläft mehrere Stunden.",
+            "Schon am nächsten Tag fühlt er sich deutlich besser.",
+            "Gesundheit ist das wertvollste Gut im menschlichen Leben.",
+            "Regelmäßiger Sport und Vitamine stärken das Immunsystem nachhaltig.",
+            "Nach drei Tagen ist Stefan wieder komplett gesund und arbeitsfähig."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Stefan wacht am Morgen mit starken Kopfschmerzen und Halsschmerzen auf.": "Stefan wakes up in the morning with a severe headache and sore throat.",
+          "Er misst seine Körpertemperatur und stellt fest, dass er Fieber hat.": "He measures his body temperature and discovers that he has a fever.",
+          "Sofort ruft er in der Hausarztpraxis an, um einen Termin zu vereinbaren.": "Immediately he calls the family doctor's practice to make an appointment.",
+          "Die Arzthelferin sagt, er könne um zehn Uhr vorbeikommen.": "The medical assistant says he can come by at ten o'clock.",
+          "Im Warteraum sitzen mehrere Patienten, die leise miteinander sprechen.": "In the waiting room sit several patients talking quietly with each other.",
+          "Nach kurzer Zeit wird Stefan in das Behandlungszimmer gerufen.": "After a short time Stefan is called into the treatment room.",
+          "Der Arzt untersucht gründlich seinen Hals, hört die Lunge ab und misst Blutdruck.": "The doctor thoroughly examines his throat, listens to the lungs, and measures blood pressure.",
+          "Die Diagnose lautet: Eine grippale Erkältung durch Infektion.": "The diagnosis is: A flu-like cold due to infection.",
+          "Der Arzt verschreibt ihm Medikamente und schreibt ihn für drei Tage krank.": "The doctor prescribes him medication and writes him off sick for three days.",
+          "Er rät Stefan, viel heißen Tee zu trinken und Bettruhe einzuhalten.": "He advises Stefan to drink plenty of hot tea and keep to bed rest.",
+          "Mit dem Rezept geht Stefan direkt in die nahegelegene Apotheke.": "With the prescription Stefan goes directly to the nearby pharmacy.",
+          "Die Apothekerin erklärt ihm genau die Einnahme der Tabletten und des Hustensafts.": "The pharmacist explains to him exactly how to take the pills and cough syrup.",
+          "Stefan kauft zusätzlich noch Schmerzmittel und Taschentücher.": "Stefan additionally buys painkillers and tissues.",
+          "Zuhause legt er sich sofort ins warme Bett und ruht sich aus.": "At home he immediately lies down in warm bed and rests.",
+          "Er trinkt Kamillentee mit Honig und schläft mehrere Stunden.": "He drinks chamomile tea with honey and sleeps for several hours.",
+          "Schon am nächsten Tag fühlt er sich deutlich besser.": "As early as the next day he feels significantly better.",
+          "Gesundheit ist das wertvollste Gut im menschlichen Leben.": "Health is the most valuable asset in human life.",
+          "Regelmäßiger Sport und Vitamine stärken das Immunsystem nachhaltig.": "Regular exercise and vitamins strengthen the immune system effectively.",
+          "Nach drei Tagen ist Stefan wieder komplett gesund und arbeitsfähig.": "After three days Stefan is completely healthy and fit for work again."
+        }
+      }
+    ]
+  },
+  {
+    "id": "goethe-8",
+    "title": "Freizeit, Sport & Natur",
+    "germanTitle": "Freizeit, Sport & Natur",
+    "author": "Goethe Exam Master Edition",
+    "translator": "Goethe Exam Master Edition",
+    "level": "Goethe A1/A2",
+    "accentColor": "#2563EB",
+    "description": "Goethe Vocab: Hobbys, Fitness, Fußball, Natur & Entspannung.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Freizeit, Sport & Natur",
+        "paragraphs": [
+          [
+            "In seiner Freizeit treibt Daniel schrecklich gerne unterschiedliche Sportarten.",
+            "Zweimal in der Woche geht er abends ins örtliche Fitnessstudio.",
+            "Dort trainiert er Muskeln an Geräten und läuft auf dem Laufband.",
+            "Am Samstag spielt er regelmäßig Fußball in einem Freizeitverein.",
+            "Die Mannschaft trifft sich auf dem grünen Sportplatz im Dorf.",
+            "Das Fußballspiel macht allen Mitspielern riesigen Spaß.",
+            "Nach dem Spiel trinken sie gemeinsam ein kühles Erfrischungsgetränk.",
+            "Sonntags unternimmt Daniel am liebsten Ausflüge in die freie Natur.",
+            "Er fährt mit seinem Fahrrad durch Wälder und an Flüssen entlang.",
+            "Er nimmt seine Digitalkamera mit, um Landschaften zu fotografieren.",
+            "Manchmal geht er auch im nahen See schwimmen oder geht joggen.",
+            "Sportliche Aktivität hilft ihm, den Alltagsstress komplett zu vergessen.",
+            "Im Winter geht er gerne in den Alpen Skifahren.",
+            "Bewegung an der frischen Luft hält Körper und Geist fit.",
+            "Auch Kultur gehört zu seinen vielseitigen Hobbys.",
+            "Gelegentlich besucht er Konzerte, Theaterstücke oder das Kino.",
+            "Eine ausgewogene Balance zwischen Arbeit und Freizeit ist wichtig.",
+            "Daniel genießt jeden aktiven Tag in vollen Zügen."
+          ]
+        ],
+        "sentenceTranslations": {
+          "In seiner Freizeit treibt Daniel schrecklich gerne unterschiedliche Sportarten.": "In his free time Daniel terribly loves doing various sports.",
+          "Zweimal in der Woche geht er abends ins örtliche Fitnessstudio.": "Twice a week he goes to the local gym in the evening.",
+          "Dort trainiert er Muskeln an Geräten und läuft auf dem Laufband.": "There he trains muscles on machines and runs on the treadmill.",
+          "Am Samstag spielt er regelmäßig Fußball in einem Freizeitverein.": "On Saturday he regularly plays soccer in a recreational club.",
+          "Die Mannschaft trifft sich auf dem grünen Sportplatz im Dorf.": "The team meets on the green sports field in the village.",
+          "Das Fußballspiel macht allen Mitspielern riesigen Spaß.": "The soccer match brings huge fun to all teammates.",
+          "Nach dem Spiel trinken sie gemeinsam ein kühles Erfrischungsgetränk.": "After the match they drink a cool refreshing beverage together.",
+          "Sonntags unternimmt Daniel am liebsten Ausflüge in die freie Natur.": "On Sundays Daniel prefers undertaking trips into open nature.",
+          "Er fährt mit seinem Fahrrad durch Wälder und an Flüssen entlang.": "He rides his bicycle through forests and along rivers.",
+          "Er nimmt seine Digitalkamera mit, um Landschaften zu fotografieren.": "He takes his digital camera along to photograph landscapes.",
+          "Manchmal geht er auch im nahen See schwimmen oder geht joggen.": "Sometimes he also goes swimming in the nearby lake or goes jogging.",
+          "Sportliche Aktivität hilft ihm, den Alltagsstress komplett zu vergessen.": "Sports activity helps him completely forget everyday stress.",
+          "Im Winter geht er gerne in den Alpen Skifahren.": "In winter he likes going skiing in the Alps.",
+          "Bewegung an der frischen Luft hält Körper und Geist fit.": "Movement in the fresh air keeps body and mind fit.",
+          "Auch Kultur gehört zu seinen vielseitigen Hobbys.": "Culture also belongs to his diverse hobbies.",
+          "Gelegentlich besucht er Konzerte, Theaterstücke oder das Kino.": "Occasionally he visits concerts, theater plays, or the cinema.",
+          "Eine ausgewogene Balance zwischen Arbeit und Freizeit ist wichtig.": "A balanced equilibrium between work and leisure is important.",
+          "Daniel genießt jeden aktiven Tag in vollen Zügen.": "Daniel enjoys every active day to the fullest."
+        }
+      }
+    ]
+  },
+  {
+    "id": "goethe-9",
+    "title": "Wetter, Jahreszeiten & Umwelt",
+    "germanTitle": "Wetter, Jahreszeiten & Umwelt",
+    "author": "Goethe Exam Master Edition",
+    "translator": "Goethe Exam Master Edition",
+    "level": "Goethe A1/A2",
+    "accentColor": "#2563EB",
+    "description": "Goethe Vocab: Temperatur, Frühling, Sommer, Herbst, Winter & Klima.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Wetter, Jahreszeiten & Umwelt",
+        "paragraphs": [
+          [
+            "Das Wetter in Mitteleuropa verändert sich stark mit den vier Jahreszeiten.",
+            "Im Frühling erwacht die Natur zu neuem Leben und Blumen blühen.",
+            "Die Temperaturen steigen langsam und die Tage werden deutlich länger.",
+            "Im Sommer ist es oft sehr heiß mit Temperaturen über dreißig Grad.",
+            "Manchmal gibt es am Nachmittag kurze, heftige Gewitter mit Regen.",
+            "Viele Menschen fahren im Sommer an den Strand oder ins Schwimmbad.",
+            "Im Herbst verfärben sich die Blätter der Bäume rot und gelb.",
+            "Es weht oft ein starker Wind und es regnet häufiger.",
+            "Kinder lassen bunte Drachen im Wind auf den Feldern fliegen.",
+            "Der Winter bringt Kälte, Frost und manchmal auch weißen Schnee.",
+            "Die Menschen tragen dicke Mäntel, Mützen, Schals und Handschuhe.",
+            "Wenn es friert, frieren die Seen zu und man kann Schlittschuhlaufen.",
+            "Der Wetterbericht im Fernsehen informiert täglich über die Prognose.",
+            "Umweltschutz ist heute ein zentrales Thema für unsere Gesellschaft.",
+            "Mülltrennung, Energiesparen und Radfahren schonen das Klima.",
+            "Wir müssen die Natur für zukünftige Generationen schützen.",
+            "Jede Jahreszeit hat ihren eigenen besonderen Charme und Reiz.",
+            "Ein Spaziergang an der frischen Luft ist zu jeder Jahreszeit schön."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Das Wetter in Mitteleuropa verändert sich stark mit den vier Jahreszeiten.": "The weather in Central Europe changes strongly with the four seasons.",
+          "Im Frühling erwacht die Natur zu neuem Leben und Blumen blühen.": "In spring nature awakens to new life and flowers bloom.",
+          "Die Temperaturen steigen langsam und die Tage werden deutlich länger.": "Temperatures rise slowly and the days become significantly longer.",
+          "Im Sommer ist es oft sehr heiß mit Temperaturen über dreißig Grad.": "In summer it is often very hot with temperatures over thirty degrees.",
+          "Manchmal gibt es am Nachmittag kurze, heftige Gewitter mit Regen.": "Sometimes there are short, heavy thunderstorms with rain in the afternoon.",
+          "Viele Menschen fahren im Sommer an den Strand oder ins Schwimmbad.": "Many people drive to the beach or swimming pool in summer.",
+          "Im Herbst verfärben sich die Blätter der Bäume rot und gelb.": "In autumn the leaves of the trees turn red and yellow.",
+          "Es weht oft ein starker Wind und es regnet häufiger.": "A strong wind often blows and it rains more frequently.",
+          "Kinder lassen bunte Drachen im Wind auf den Feldern fliegen.": "Children fly colorful kites in the wind in the fields.",
+          "Der Winter bringt Kälte, Frost und manchmal auch weißen Schnee.": "Winter brings cold, frost, and sometimes also white snow.",
+          "Die Menschen tragen dicke Mäntel, Mützen, Schals und Handschuhe.": "People wear thick coats, beanies, scarves, and gloves.",
+          "Wenn es friert, frieren die Seen zu und man kann Schlittschuhlaufen.": "When it freezes, lakes freeze over and one can ice-skate.",
+          "Der Wetterbericht im Fernsehen informiert täglich über die Prognose.": "The weather forecast on television informs daily about the prognosis.",
+          "Umweltschutz ist heute ein zentrales Thema für unsere Gesellschaft.": "Environmental protection is a central topic for our society today.",
+          "Mülltrennung, Energiesparen und Radfahren schonen das Klima.": "Waste separation, energy saving, and cycling spare the climate.",
+          "Wir müssen die Natur für zukünftige Generationen schützen.": "We must protect nature for future generations.",
+          "Jede Jahreszeit hat ihren eigenen besonderen Charme und Reiz.": "Every season has its own special charm and appeal.",
+          "Ein Spaziergang an der frischen Luft ist zu jeder Jahreszeit schön.": "A walk in the fresh air is beautiful in every season."
+        }
+      }
+    ]
+  },
+  {
+    "id": "goethe-10",
+    "title": "Bildung, Technik & Medien",
+    "germanTitle": "Bildung, Technik & Medien",
+    "author": "Goethe Exam Master Edition",
+    "translator": "Goethe Exam Master Edition",
+    "level": "Goethe A1/A2",
+    "accentColor": "#2563EB",
+    "description": "Goethe Vocab: Lernen, Sprachen, Computer, Internet, Medien & Zukunft.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Bildung, Technik & Medien",
+        "paragraphs": [
+          [
+            "Moderne Technologie verändert unser tägliches Leben und Lernen rasend schnell.",
+            "Immer mehr Menschen nutzen Smartphones, Laptops und das Internet.",
+            "Lisa besucht einen Online-Sprachkurs, um ihr Deutsch zu verbessern.",
+            "Sie nutzt eine digitale Lern-App auf ihrem Tablet-Computer.",
+            "Die App bietet interaktive Übungen für Grammatik und Wortschatz.",
+            "Jeden Tag lernt Lisa zwanzig neue deutsche Vokabeln mit Beispielsätzen.",
+            "Über Videokonferenzen spricht sie regelmäßig mit Muttersprachlern.",
+            "Das Hören von deutschen Podcasts schult ihr Hörverstehen enorm.",
+            "Medien bieten heute unendlich viele Möglichkeiten zur Weiterbildung.",
+            "In der digitalen Bibliothek recherchiert Lisa für ihre Abschlussarbeit.",
+            "Sie speichert wichtige Artikel ab und teilt sie mit Studienkollegen.",
+            "Fremdsprachenkenntnisse sind im globalen Berufsleben von großer Bedeutung.",
+            "Sie eröffnen neue berufliche Chancen und persönliche Horizonte.",
+            "Lebenslanges Lernen hält das Gehirn aktiv und flexibel.",
+            "Lisa ist stolz auf ihre stetigen Fortschritte beim Deutschlernen.",
+            "Bald möchte sie das offizielle Goethe-Zertifikat A2 erfolgreich ablegen.",
+            "Mit Fleiß und Motivation kann man jedes Lernziel erreichen.",
+            "Wissen ist der Schlüssel zu einer erfolgreichen Zukunft."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Moderne Technologie verändert unser tägliches Leben und Lernen rasend schnell.": "Modern technology transforms our daily life and learning exceedingly fast.",
+          "Immer mehr Menschen nutzen Smartphones, Laptops und das Internet.": "More and more people use smartphones, laptops, and the internet.",
+          "Lisa besucht einen Online-Sprachkurs, um ihr Deutsch zu verbessern.": "Lisa attends an online language course to improve her German.",
+          "Sie nutzt eine digitale Lern-App auf ihrem Tablet-Computer.": "She uses a digital learning app on her tablet computer.",
+          "Die App bietet interaktive Übungen für Grammatik und Wortschatz.": "The app offers interactive exercises for grammar and vocabulary.",
+          "Jeden Tag lernt Lisa zwanzig neue deutsche Vokabeln mit Beispielsätzen.": "Every day Lisa learns twenty new German vocabulary words with example sentences.",
+          "Über Videokonferenzen spricht sie regelmäßig mit Muttersprachlern.": "Via video conferences she regularly speaks with native speakers.",
+          "Das Hören von deutschen Podcasts schult ihr Hörverstehen enorm.": "Listening to German podcasts trains her listening comprehension enormously.",
+          "Medien bieten heute unendlich viele Möglichkeiten zur Weiterbildung.": "Media offers infinitely many opportunities for further education today.",
+          "In der digitalen Bibliothek recherchiert Lisa für ihre Abschlussarbeit.": "In the digital library Lisa researches for her final thesis.",
+          "Sie speichert wichtige Artikel ab und teilt sie mit Studienkollegen.": "She saves important articles and shares them with university colleagues.",
+          "Fremdsprachenkenntnisse sind im globalen Berufsleben von großer Bedeutung.": "Foreign language skills are of great importance in global professional life.",
+          "Sie eröffnen neue berufliche Chancen und persönliche Horizonte.": "They open up new professional opportunities and personal horizons.",
+          "Lebenslanges Lernen hält das Gehirn aktiv und flexibel.": "Lifelong learning keeps the brain active and flexible.",
+          "Lisa ist stolz auf ihre stetigen Fortschritte beim Deutschlernen.": "Lisa is proud of her steady progress in learning German.",
+          "Bald möchte sie das offizielle Goethe-Zertifikat A2 erfolgreich ablegen.": "Soon she wants to successfully pass the official Goethe Certificate A2.",
+          "Mit Fleiß und Motivation kann man jedes Lernziel erreichen.": "With diligence and motivation one can reach any learning goal.",
+          "Wissen ist der Schlüssel zu einer erfolgreichen Zukunft.": "Knowledge is the key to a successful future."
+        }
+      }
+    ]
+  }
+]

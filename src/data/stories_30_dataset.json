@@ -1,0 +1,1124 @@
+[
+  {
+    "id": "a1-1",
+    "title": "Der Morgen in Berlin",
+    "germanTitle": "Der Morgen in Berlin",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Thomas steht früh auf und trinkt einen heißen Kaffee in Berlin.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der Morgen in Berlin",
+        "paragraphs": [
+          [
+            "Es ist sieben Uhr morgens in Berlin.",
+            "Thomas steht auf und öffnet das Fenster.",
+            "Die Sonne scheint hell am blauen Himmel.",
+            "Er geht in die Küche und macht frischen Kaffee.",
+            "Thomas isst ein leckeres Brot mit Butter und Käse.",
+            "Er hört Musik im Radio und lächelt.",
+            "Um acht Uhr verlässt er die Wohnung und geht zur U-Bahn.",
+            "Der Tag beginnt sehr schön."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Es ist sieben Uhr morgens in Berlin.": "It is seven o'clock in the morning in Berlin.",
+          "Thomas steht auf und öffnet das Fenster.": "Thomas gets up and opens the window.",
+          "Die Sonne scheint hell am blauen Himmel.": "The sun is shining brightly in the blue sky.",
+          "Er geht in die Küche und macht frischen Kaffee.": "He goes into the kitchen and makes fresh coffee.",
+          "Thomas isst ein leckeres Brot mit Butter und Käse.": "Thomas eats delicious bread with butter and cheese.",
+          "Er hört Musik im Radio und lächelt.": "He listens to music on the radio and smiles.",
+          "Um acht Uhr verlässt er die Wohnung und geht zur U-Bahn.": "At eight o'clock he leaves the apartment and goes to the subway.",
+          "Der Tag beginnt sehr schön.": "The day begins very nicely."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-2",
+    "title": "Im Supermarkt",
+    "germanTitle": "Im Supermarkt",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Maria kauft frisches Gemüse und Obst für das Abendessen.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Im Supermarkt",
+        "paragraphs": [
+          [
+            "Maria braucht Lebensmittel für die Woche.",
+            "Sie nimmt einen Einkaufswagen am Eingang.",
+            "Zuerst kauft sie rote Äpfel und gelbe Bananen.",
+            "Dann sucht sie frische Milch und zwei Flaschen Wasser.",
+            "An der Kasse bezahlt Maria zwanzig Euro.",
+            "Die Verkäuferin sagt freundlich: Auf Wiedersehen!",
+            "Maria geht zufrieden nach Hause."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Maria braucht Lebensmittel für die Woche.": "Maria needs groceries for the week.",
+          "Sie nimmt einen Einkaufswagen am Eingang.": "She takes a shopping cart at the entrance.",
+          "Zuerst kauft sie rote Äpfel und gelbe Bananen.": "First she buys red apples and yellow bananas.",
+          "Dann sucht sie frische Milch und zwei Flaschen Wasser.": "Then she looks for fresh milk and two bottles of water.",
+          "An der Kasse bezahlt Maria zwanzig Euro.": "At the checkout, Maria pays twenty euros.",
+          "Die Verkäuferin sagt freundlich: Auf Wiedersehen!": "The cashier says kindly: Goodbye!",
+          "Maria geht zufrieden nach Hause.": "Maria goes home satisfied."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-3",
+    "title": "Das neue Fahrrad",
+    "germanTitle": "Das neue Fahrrad",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Paul bekommt ein blaues Fahrrad zum Geburtstag.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Das neue Fahrrad",
+        "paragraphs": [
+          [
+            "Heute ist ein besonderer Tag für Paul.",
+            "Er feiert seinen zehnten Geburtstag.",
+            "Seine Eltern schenken ihm ein schönes blaues Fahrrad.",
+            "Paul freut sich sehr und sagt Danke.",
+            "Er setzt seinen Helm auf und fährt in den Park.",
+            "Das Fahrrad fährt sehr schnell.",
+            "Paul lacht laut im Wind."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Heute ist ein besonderer Tag für Paul.": "Today is a special day for Paul.",
+          "Er feiert seinen zehnten Geburtstag.": "He is celebrating his tenth birthday.",
+          "Seine Eltern schenken ihm ein schönes blaues Fahrrad.": "His parents give him a nice blue bicycle.",
+          "Paul freut sich sehr und sagt Danke.": "Paul is very happy and says thank you.",
+          "Er setzt seinen Helm auf und fährt in den Park.": "He puts on his helmet and rides into the park.",
+          "Das Fahrrad fährt sehr schnell.": "The bicycle rides very fast.",
+          "Paul lacht laut im Wind.": "Paul laughs out loud in the wind."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-4",
+    "title": "Ein Tag am See",
+    "germanTitle": "Ein Tag am See",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Anna und Peter machen ein Picknick am ruhigen See.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Ein Tag am See",
+        "paragraphs": [
+          [
+            "Im Sommer ist es warm in Deutschland.",
+            "Anna und Peter fahren mit dem Bus zum See.",
+            "Das Wasser ist klar und erfrischend.",
+            "Sie legen eine große Decke ins grüne Gras.",
+            "Peter bringt leckere Sandwichs und Saft mit.",
+            "Sie schwimmen im See und genießen die Sonne.",
+            "Am Abend fahren sie glücklich heim."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Im Sommer ist es warm in Deutschland.": "In summer it is warm in Germany.",
+          "Anna und Peter fahren mit dem Bus zum See.": "Anna and Peter take the bus to the lake.",
+          "Das Wasser ist klar und erfrischend.": "The water is clear and refreshing.",
+          "Sie legen eine große Decke ins grüne Gras.": "They place a large blanket on the green grass.",
+          "Peter bringt leckere Sandwichs und Saft mit.": "Peter brings delicious sandwiches and juice.",
+          "Sie schwimmen im See und genießen die Sonne.": "They swim in the lake and enjoy the sun.",
+          "Am Abend fahren sie glücklich heim.": "In the evening they happily drive home."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-5",
+    "title": "Der kleine Hund Max",
+    "germanTitle": "Der kleine Hund Max",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Max ist ein verspielter brauner Hund, der Bälle liebt.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der kleine Hund Max",
+        "paragraphs": [
+          [
+            "Max ist ein kleiner brauner Hund.",
+            "Er hat große Ohren und eine schwarze Nase.",
+            "Jeden Nachmittag spielt Max im Garten.",
+            "Er rennt hinter einem roten Ball her.",
+            "Wenn er müde ist, schläft er auf seinem Kissen.",
+            "Alle Kinder im Haus lieben Max.",
+            "Er ist der beste Freund der Familie."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Max ist ein kleiner brauner Hund.": "Max is a small brown dog.",
+          "Er hat große Ohren und eine schwarze Nase.": "He has big ears and a black nose.",
+          "Jeden Nachmittag spielt Max im Garten.": "Every afternoon Max plays in the garden.",
+          "Er rennt hinter einem roten Ball her.": "He runs after a red ball.",
+          "Wenn er müde ist, schläft er auf seinem Kissen.": "When he is tired, he sleeps on his pillow.",
+          "Alle Kinder im Haus lieben Max.": "All the children in the house love Max.",
+          "Er ist der beste Freund der Familie.": "He is the family's best friend."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-6",
+    "title": "Der Bäcker Hans",
+    "germanTitle": "Der Bäcker Hans",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Bäcker Hans steht um drei Uhr auf und backt frische Brötchen.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der Bäcker Hans",
+        "paragraphs": [
+          [
+            "Hans ist Bäcker von Beruf.",
+            "Er steht schon um drei Uhr nachts auf.",
+            "In der Bäckerei duftet es nach frischem Brot.",
+            "Hans macht warme Brötchen und süße Kuchen.",
+            "Um sieben Uhr kommen die ersten Kunden.",
+            "Sie kaufen frische Brezeln für das Frühstück.",
+            "Hans lächelt und wünscht allen einen guten Tag."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Hans ist Bäcker von Beruf.": "Hans is a baker by profession.",
+          "Er steht schon um drei Uhr nachts auf.": "He gets up as early as three o'clock at night.",
+          "In der Bäckerei duftet es nach frischem Brot.": "The bakery smells of fresh bread.",
+          "Hans macht warme Brötchen und süße Kuchen.": "Hans makes warm rolls and sweet cakes.",
+          "Um sieben Uhr kommen die ersten Kunden.": "At seven o'clock the first customers arrive.",
+          "Sie kaufen frische Brezeln für das Frühstück.": "They buy fresh pretzels for breakfast.",
+          "Hans lächelt und wünscht allen einen guten Tag.": "Hans smiles and wishes everyone a good day."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-7",
+    "title": "Ein Brief aus München",
+    "germanTitle": "Ein Brief aus München",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Sofia schreibt einen netten Brief an ihre Großmutter.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Ein Brief aus München",
+        "paragraphs": [
+          [
+            "Sofia wohnt seit einem Monat in München.",
+            "Sie nimmt Stift und Papier in die Hand.",
+            "Sie schreibt einen lieben Brief an ihre Oma.",
+            "Sofia erzählt von ihrer neuen Wohnung und der Arbeit.",
+            "München ist eine wunderschöne Stadt mit vielen Parks.",
+            "Sie klebt eine Briefmarke auf den Umschlag.",
+            "Morgen wirft sie den Brief in den Postkasten."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Sofia wohnt seit einem Monat in München.": "Sofia has been living in Munich for a month.",
+          "Sie nimmt Stift und Papier in die Hand.": "She picks up pen and paper.",
+          "Sie schreibt einen lieben Brief an ihre Oma.": "She writes a sweet letter to her grandma.",
+          "Sofia erzählt von ihrer neuen Wohnung und der Arbeit.": "Sofia talks about her new apartment and work.",
+          "München ist eine wunderschöne Stadt mit vielen Parks.": "Munich is a beautiful city with many parks.",
+          "Sie klebt eine Briefmarke auf den Umschlag.": "She sticks a stamp on the envelope.",
+          "Morgen wirft sie den Brief in den Postkasten.": "Tomorrow she drops the letter into the mailbox."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-8",
+    "title": "Die Kaffeepause",
+    "germanTitle": "Die Kaffeepause",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Kollegen machen eine kurze Pause im Büro.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Die Kaffeepause",
+        "paragraphs": [
+          [
+            "Es ist zwölf Uhr mittags im Büro.",
+            "Markus und Julia machen eine Kaffeepause.",
+            "Sie gehen zusammen in die kleine Küche.",
+            "Markus trinkt Cappuccino und Julia nimmt Tee.",
+            "Sie sprechen über ihre Pläne für das Wochenende.",
+            "Die Pause dauert fünfzehn Minuten.",
+            "Danach arbeiten beide konzentriert weiter."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Es ist zwölf Uhr mittags im Büro.": "It is twelve o'clock noon in the office.",
+          "Markus und Julia machen eine Kaffeepause.": "Markus and Julia take a coffee break.",
+          "Sie gehen zusammen in die kleine Küche.": "They go into the small kitchen together.",
+          "Markus trinkt Cappuccino und Julia nimmt Tee.": "Markus drinks cappuccino and Julia has tea.",
+          "Sie sprechen über ihre Pläne für das Wochenende.": "They talk about their plans for the weekend.",
+          "Die Pause dauert fünfzehn Minuten.": "The break lasts fifteen minutes.",
+          "Danach arbeiten beide konzentriert weiter.": "After that, both continue working focused."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-9",
+    "title": "Im Stadtpark",
+    "germanTitle": "Im Stadtpark",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Ein entspannter Nachmittag unter grünen Bäumen.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Im Stadtpark",
+        "paragraphs": [
+          [
+            "Der Stadtpark ist groß und grün.",
+            "Viele Menschen gehen hier spazieren.",
+            "Kinder spielen lachend auf dem Spielplatz.",
+            "Ein alter Mann füttert die Enten am Teich.",
+            "Zwei Jugendliche spielen Gitarre unter einer Eiche.",
+            "Die Vögel singen schöne Lieder.",
+            "Der Park ist ein ruhiger Ort in der Stadt."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Der Stadtpark ist groß und grün.": "The city park is large and green.",
+          "Viele Menschen gehen hier spazieren.": "Many people go for a walk here.",
+          "Kinder spielen lachend auf dem Spielplatz.": "Children laughingly play on the playground.",
+          "Ein alter Mann füttert die Enten am Teich.": "An old man feeds the ducks at the pond.",
+          "Zwei Jugendliche spielen Gitarre unter einer Eiche.": "Two teenagers play guitar under an oak tree.",
+          "Die Vögel singen schöne Lieder.": "The birds sing beautiful songs.",
+          "Der Park ist ein ruhiger Ort in der Stadt.": "The park is a quiet place in the city."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1-10",
+    "title": "Mein Geburtstag",
+    "germanTitle": "Mein Geburtstag",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1",
+    "accentColor": "#E2B042",
+    "description": "Laura feiert mit Freunden und einer leckeren Schokoladentorte.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Mein Geburtstag",
+        "paragraphs": [
+          [
+            "Heute habe ich Geburtstag!",
+            "Meine besten Freunde kommen um fünf Uhr zu Besuch.",
+            "Meine Mutter hat eine Schokoladentorte gebacken.",
+            "Auf der Torte stehen zwei Kerzen.",
+            "Wir singen zusammen Lieder und essen Kuchen.",
+            "Ich bekomme tolle Geschenke und Spiele.",
+            "Es ist eine wunderbare Geburtstagsfeier."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Heute habe ich Geburtstag!": "Today is my birthday!",
+          "Meine besten Freunde kommen um fünf Uhr zu Besuch.": "My best friends come to visit at five o'clock.",
+          "Meine Mutter hat eine Schokoladentorte gebacken.": "My mother baked a chocolate cake.",
+          "Auf der Torte stehen zwei Kerzen.": "There are two candles on the cake.",
+          "Wir singen zusammen Lieder und essen Kuchen.": "We sing songs together and eat cake.",
+          "Ich bekomme tolle Geschenke und Spiele.": "I get great presents and games.",
+          "Es ist eine wunderbare Geburtstagsfeier.": "It is a wonderful birthday party."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1a2-1",
+    "title": "Reise nach Hamburg",
+    "germanTitle": "Reise nach Hamburg",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1 - A2",
+    "accentColor": "#C15B3D",
+    "description": "Lukas nimmt den Zug nach Hamburg und besucht den berühmten Hafen.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Reise nach Hamburg",
+        "paragraphs": [
+          [
+            "Lukas steigt früh am Hauptbahnhof in den ICE-Zug ein.",
+            "Der Zug fährt pünktlich ab und beschleunigt schnell.",
+            "Lukas schaut aus dem Fenster und sieht grüne Felder.",
+            "Nach zwei Stunden kommt er am Hamburger Hauptbahnhof an.",
+            "Er geht direkt zum berühmten Hamburger Hafen.",
+            "Dort sieht er riesige Schiffe und kreischende Möwen.",
+            "Er kauft sich ein frisches Fischbrötchen an der Promenade.",
+            "Hamburg gefällt ihm wirklich sehr gut."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Lukas steigt früh am Hauptbahnhof in den ICE-Zug ein.": "Lukas gets on the ICE train early at the main station.",
+          "Der Zug fährt pünktlich ab und beschleunigt schnell.": "The train departs punctually and accelerates quickly.",
+          "Lukas schaut aus dem Fenster und sieht grüne Felder.": "Lukas looks out the window and sees green fields.",
+          "Nach zwei Stunden kommt er am Hamburger Hauptbahnhof an.": "After two hours he arrives at Hamburg main station.",
+          "Er geht direkt zum berühmten Hamburger Hafen.": "He goes directly to the famous Hamburg harbor.",
+          "Dort sieht er riesige Schiffe und kreischende Möwen.": "There he sees huge ships and screeching seagulls.",
+          "Er kauft sich ein frisches Fischbrötchen an der Promenade.": "He buys a fresh fish sandwich on the promenade.",
+          "Hamburg gefällt ihm wirklich sehr gut.": "He really likes Hamburg very much."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1a2-2",
+    "title": "Der verlorene Schlüssel",
+    "germanTitle": "Der verlorene Schlüssel",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1 - A2",
+    "accentColor": "#C15B3D",
+    "description": "Felix sucht aufgeregt seinen Haustürschlüssel vor der Wohnung.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der verlorene Schlüssel",
+        "paragraphs": [
+          [
+            "Felix kommt abends von der Arbeit nach Hause.",
+            "Er steht vor seiner Wohnungstür und greift in seine Taschen.",
+            "Plötzlich erschrickt er: Der Schlüssel ist weg!",
+            "Er sucht im Rucksack und in der Jacke, aber findet nichts.",
+            "Felix geht vorsichtig den Weg zur Bushaltestelle zurück.",
+            "Auf der Straße glänzt etwas im Licht der Straßenlaterne.",
+            "Es ist sein Schlüsselbund! Er atmet erleichtert auf.",
+            "Nun kann er endlich in seine warme Wohnung gehen."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Felix kommt abends von der Arbeit nach Hause.": "Felix comes home from work in the evening.",
+          "Er steht vor seiner Wohnungstür und greift in seine Taschen.": "He stands in front of his apartment door and reaches into his pockets.",
+          "Plötzlich erschrickt er: Der Schlüssel ist weg!": "Suddenly he gets scared: The key is gone!",
+          "Er sucht im Rucksack und in der Jacke, aber findet nichts.": "He looks in the backpack and jacket, but finds nothing.",
+          "Felix geht vorsichtig den Weg zur Bushaltestelle zurück.": "Felix carefully walks back the path to the bus stop.",
+          "Auf der Straße glänzt etwas im Licht der Straßenlaterne.": "On the street, something shines in the light of the streetlight.",
+          "Es ist sein Schlüsselbund! Er atmet erleichtert auf.": "It is his key ring! He sighs with relief.",
+          "Nun kann er endlich in seine warme Wohnung gehen.": "Now he can finally go into his warm apartment."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1a2-3",
+    "title": "Das Sommerfest",
+    "germanTitle": "Das Sommerfest",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1 - A2",
+    "accentColor": "#C15B3D",
+    "description": "Die ganze Nachbarschaft feiert zusammen im Garten.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Das Sommerfest",
+        "paragraphs": [
+          [
+            "Jedes Jahr im Juli organisiert die Nachbarschaft ein Sommerfest.",
+            "Im großen Garten stehen Tische mit bunten Decken.",
+            "Herr Müller grillt Würstchen und Steaks auf dem Grill.",
+            "Frau Schmidt bringt einen hausgemachten Kartoffelsalat mit.",
+            "Die Kinder spielen Fußball und lachen herzlich.",
+            "Abends brennen kleine Windlichter auf den Tischen.",
+            "Die Nachbarn sprechen und singen bis spät in die Nacht."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Jedes Jahr im Juli organisiert die Nachbarschaft ein Sommerfest.": "Every year in July the neighborhood organizes a summer festival.",
+          "Im großen Garten stehen Tische mit bunten Decken.": "In the large garden stand tables with colorful blankets.",
+          "Herr Müller grillt Würstchen und Steaks auf dem Grill.": "Mr. Müller grills sausages and steaks on the grill.",
+          "Frau Schmidt bringt einen hausgemachten Kartoffelsalat mit.": "Mrs. Schmidt brings a homemade potato salad.",
+          "Die Kinder spielen Fußball und lachen herzlich.": "The children play soccer and laugh heartily.",
+          "Abends brennen kleine Windlichter auf den Tischen.": "In the evening small lanterns burn on the tables.",
+          "Die Nachbarn sprechen und singen bis spät in die Nacht.": "The neighbors talk and sing until late into the night."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1a2-4",
+    "title": "Ein Abend im Restaurant",
+    "germanTitle": "Ein Abend im Restaurant",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1 - A2",
+    "accentColor": "#C15B3D",
+    "description": "Claudia und Ben bestellen leckeres Essen beim Italiener.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Ein Abend im Restaurant",
+        "paragraphs": [
+          [
+            "Claudia und Ben haben heute Hochzeitstag.",
+            "Sie haben einen Tisch im italienischen Restaurant reserviert.",
+            "Der Kellner bringt die Speisekarte und brennende Kerzen.",
+            "Ben bestellt Pizza mit Champignons und Schinken.",
+            "Claudia wählt frische Pasta mit Pesto und Tomaten.",
+            "Das Essen schmeckt hervorragend.",
+            "Zum Nachtisch teilen sie sich ein köstliches Tiramisu."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Claudia und Ben haben heute Hochzeitstag.": "Claudia and Ben have their wedding anniversary today.",
+          "Sie haben einen Tisch im italienischen Restaurant reserviert.": "They reserved a table at the Italian restaurant.",
+          "Der Kellner bringt die Speisekarte und brennende Kerzen.": "The waiter brings the menu and burning candles.",
+          "Ben bestellt Pizza mit Champignons und Schinken.": "Ben orders pizza with mushrooms and ham.",
+          "Claudia wählt frische Pasta mit Pesto und Tomaten.": "Claudia chooses fresh pasta with pesto and tomatoes.",
+          "Das Essen schmeckt hervorragend.": "The food tastes outstanding.",
+          "Zum Nachtisch teilen sie sich ein köstliches Tiramisu.": "For dessert they share a delicious tiramisu."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1a2-5",
+    "title": "Die Katze Mimmi",
+    "germanTitle": "Die Katze Mimmi",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1 - A2",
+    "accentColor": "#C15B3D",
+    "description": "Mimmi klettert auf einen hohen Baum im Garten.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Die Katze Mimmi",
+        "paragraphs": [
+          [
+            "Mimmi ist eine weiße Katze mit grünen Augen.",
+            "Sie klettert schrecklich gerne auf hohe Bäume.",
+            "Heute klettert sie auf den großen Apfelbaum im Garten.",
+            "Oben schaut sie neugierig einem bunten Vogel zu.",
+            "Doch als sie hinunterspringen will, bekommt sie Angst.",
+            "Sie miaut leise um Hilfe.",
+            "Jan holt eine Leiter und rettet die kleine Katze.",
+            "Mimmi schnurrt dankbar auf seinem Arm."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Mimmi ist eine weiße Katze mit grünen Augen.": "Mimmi is a white cat with green eyes.",
+          "Sie klettert schrecklich gerne auf hohe Bäume.": "She loves climbing high trees terribly much.",
+          "Heute klettert sie auf den großen Apfelbaum im Garten.": "Today she climbs up the big apple tree in the garden.",
+          "Oben schaut sie neugierig einem bunten Vogel zu.": "Up top she curiously watches a colorful bird.",
+          "Doch als sie hinunterspringen will, bekommt sie Angst.": "But when she wants to jump down, she gets scared.",
+          "Sie miaut leise um Hilfe.": "She meows softly for help.",
+          "Jan holt eine Leiter und rettet die kleine Katze.": "Jan fetches a ladder and rescues the small cat.",
+          "Mimmi schnurrt dankbar auf seinem Arm.": "Mimmi purrs gratefully in his arms."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1a2-6",
+    "title": "Der erste Schultag",
+    "germanTitle": "Der erste Schultag",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1 - A2",
+    "accentColor": "#C15B3D",
+    "description": "Leon ist aufgeregt und trägt seine große Schultüte.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der erste Schultag",
+        "paragraphs": [
+          [
+            "Heute beginnt die Schule für den kleinen Leon.",
+            "Er trägt eine große, bunte Schultüte in den Händen.",
+            "In der Schultüte sind Stifte, Süßigkeiten und ein kleines Spielzeug.",
+            "Leon betritt das Klassenzimmer voller Neugier.",
+            "Die Lehrerin begrüßt alle Kinder herzlich mit einem Lächeln.",
+            "Leon setzt sich neben ein nettes Mädchen namens Maya.",
+            "Sie werden schnell gute Freunde."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Heute beginnt die Schule für den kleinen Leon.": "Today school starts for little Leon.",
+          "Er trägt eine große, bunte Schultüte in den Händen.": "He carries a large, colorful school cone in his hands.",
+          "In der Schultüte sind Stifte, Süßigkeiten und ein kleines Spielzeug.": "Inside the school cone are pencils, sweets, and a small toy.",
+          "Leon betritt das Klassenzimmer voller Neugier.": "Leon enters the classroom full of curiosity.",
+          "Die Lehrerin begrüßt alle Kinder herzlich mit einem Lächeln.": "The teacher welcomes all children warmly with a smile.",
+          "Leon setzt sich neben ein nettes Mädchen namens Maya.": "Leon sits down next to a nice girl named Maya.",
+          "Sie werden schnell gute Freunde.": "They quickly become good friends."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1a2-7",
+    "title": "Ein Ausflug in die Berge",
+    "germanTitle": "Ein Ausflug in die Berge",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1 - A2",
+    "accentColor": "#C15B3D",
+    "description": "Wandern im Allgäu mit herrlicher Aussicht.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Ein Ausflug in die Berge",
+        "paragraphs": [
+          [
+            "Am Wochenende wandert Familie Weber im Allgäu.",
+            "Der Wanderweg führt steil durch einen schattigen Wald.",
+            "Unterwegs hören sie das Plätschern eines kleinen Bergbachs.",
+            "Auf der Berghütte machen sie eine verdiente Rast.",
+            "Sie essen Käsebrot und trinken kühles Wasser.",
+            "Die Aussicht vom Gipfel auf die Alpen ist atemberaubend.",
+            "Das Wandern tut der ganzen Familie gut."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Am Wochenende wandert Familie Weber im Allgäu.": "On the weekend, the Weber family hikes in the Allgäu.",
+          "Der Wanderweg führt steil durch einen schattigen Wald.": "The hiking trail leads steeply through a shady forest.",
+          "Unterwegs hören sie das Plätschern eines kleinen Bergbachs.": "Along the way they hear the babbling of a small mountain stream.",
+          "Auf der Berghütte machen sie eine verdiente Rast.": "At the mountain hut they take a well-deserved rest.",
+          "Sie essen Käsebrot und trinken kühles Wasser.": "They eat cheese bread and drink cool water.",
+          "Die Aussicht vom Gipfel auf die Alpen ist atemberaubend.": "The view of the Alps from the summit is breathtaking.",
+          "Das Wandern tut der ganzen Familie gut.": "Hiking does the whole family good."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1a2-8",
+    "title": "Das Wochenende in Wien",
+    "germanTitle": "Das Wochenende in Wien",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1 - A2",
+    "accentColor": "#C15B3D",
+    "description": "Kultur, Sachertorte und das Riesenrad in Österreich.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Das Wochenende in Wien",
+        "paragraphs": [
+          [
+            "Hannah besucht ihre Freundin in der Musikstadt Wien.",
+            "Zuerst besuchen sie das Schloss Schönbrunn.",
+            "Danach gehen sie in ein traditionelles Wiener Kaffeehaus.",
+            "Hannah probiert ein Stück berühmte Sachertorte.",
+            "Am Nachmittag fahren sie mit dem großen Riesenrad im Prater.",
+            "Von oben sieht man die ganze Stadt und die Donau.",
+            "Wien ist voller Geschichte und Magie."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Hannah besucht ihre Freundin in der Musikstadt Wien.": "Hannah visits her friend in the music city of Vienna.",
+          "Zuerst besuchen sie das Schloss Schönbrunn.": "First they visit Schönbrunn Palace.",
+          "Danach gehen sie in ein traditionelles Wiener Kaffeehaus.": "After that they go to a traditional Viennese coffee house.",
+          "Hannah probiert ein Stück berühmte Sachertorte.": "Hannah tries a piece of famous Sachertorte.",
+          "Am Nachmittag fahren sie mit dem großen Riesenrad im Prater.": "In the afternoon they ride the big Ferris wheel in the Prater.",
+          "Von oben sieht man die ganze Stadt und die Donau.": "From above you can see the whole city and the Danube.",
+          "Wien ist voller Geschichte und Magie.": "Vienna is full of history and magic."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1a2-9",
+    "title": "Der alte Flohmarkt",
+    "germanTitle": "Der alte Flohmarkt",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1 - A2",
+    "accentColor": "#C15B3D",
+    "description": "Schätze und alte Bücher am Samstagmorgen finden.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der alte Flohmarkt",
+        "paragraphs": [
+          [
+            "Jeden Samstag findet auf dem Marktplatz ein Flohmarkt statt.",
+            "Viele Standbesitzer verkaufen alte Möbel, Kleidung und Bücher.",
+            "David stöbert interessiert in einer Kiste mit Schallplatten.",
+            "Er entdeckt ein seltenes Album aus den siebziger Jahren.",
+            "Er verhandelt freundlich mit dem Verkäufer über den Preis.",
+            "Schließlich kauft er die Platte für fünf Euro.",
+            "David freut sich sehr über seinen Fund."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Jeden Samstag findet auf dem Marktplatz ein Flohmarkt statt.": "Every Saturday a flea market takes place on the market square.",
+          "Viele Standbesitzer verkaufen alte Möbel, Kleidung und Bücher.": "Many stallholders sell old furniture, clothing, and books.",
+          "David stöbert interessiert in einer Kiste mit Schallplatten.": "David interestedly browses through a box of vinyl records.",
+          "Er entdeckt ein seltenes Album aus den siebziger Jahren.": "He discovers a rare album from the 1970s.",
+          "Er verhandelt freundlich mit dem Verkäufer über den Preis.": "He friendly negotiates the price with the seller.",
+          "Schließlich kauft er die Platte für fünf Euro.": "Finally he buys the record for five euros.",
+          "David freut sich sehr über seinen Fund.": "David is very happy about his find."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a1a2-10",
+    "title": "Ein neuer Nachbar",
+    "germanTitle": "Ein neuer Nachbar",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A1 - A2",
+    "accentColor": "#C15B3D",
+    "description": "Willkommen in der Hausgemeinschaft sagen.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Ein neuer Nachbar",
+        "paragraphs": [
+          [
+            "Gestern ist ein neuer Mieter im zweiten Stock eingezogen.",
+            "Er heißt David und kommt aus Spanien.",
+            "Sarah klingelt an seiner Tür und bringt einen Kuchen vorbei.",
+            "David öffnet überrascht und lächelt erfreut.",
+            "Er lädt Sarah auf einen Tasse Tee ein.",
+            "Sie unterhalten sich nett über ihre Hobbys.",
+            "Es ist schön, so nette Nachbarn zu haben."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Gestern ist ein neuer Mieter im zweiten Stock eingezogen.": "Yesterday a new tenant moved in on the second floor.",
+          "Er heißt David und kommt aus Spanien.": "His name is David and he comes from Spain.",
+          "Sarah klingelt an seiner Tür und bringt einen Kuchen vorbei.": "Sarah rings his doorbell and brings over a cake.",
+          "David öffnet überrascht und lächelt erfreut.": "David opens surprised and smiles delighted.",
+          "Er lädt Sarah auf einen Tasse Tee ein.": "He invites Sarah for a cup of tea.",
+          "Sie unterhalten sich nett über ihre Hobbys.": "They have a nice chat about their hobbies.",
+          "Es ist schön, so nette Nachbarn zu haben.": "It is nice to have such pleasant neighbors."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a2-1",
+    "title": "Das Geheimnis im Garten",
+    "germanTitle": "Das Geheimnis im Garten",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A2",
+    "accentColor": "#4A7C59",
+    "description": "Eine alte Holzkiste unter dem Moos birgt eine Überraschung.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Das Geheimnis im Garten",
+        "paragraphs": [
+          [
+            "Beim Aufräumen des alten Gartens bemerkt Clara etwas Seltsames.",
+            "Unter dichtem Moos liegt eine kleine Holzkiste aus Eichenholz.",
+            "Die Kiste ist mit einem alten Metallschloss verschlossen.",
+            "Clara holt vorsichtig einen rostigen Schlüssel aus der Garage.",
+            "Das Schloss knackt leise und der Deckel öffnet sich langsam.",
+            "In der Kiste liegen alte schwarz-weiße Fotos und ein Tagebuch.",
+            "Die Fotos zeigen ihren Großvater als jungen Mann auf Reisen.",
+            "Clara setzt sich auf die Bank und beginnt fasziniert zu lesen."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Beim Aufräumen des alten Gartens bemerkt Clara etwas Seltsames.": "While cleaning up the old garden, Clara notices something strange.",
+          "Unter dichtem Moos liegt eine kleine Holzkiste aus Eichenholz.": "Beneath thick moss lies a small wooden box made of oak.",
+          "Die Kiste ist mit einem alten Metallschloss verschlossen.": "The box is locked with an old metal lock.",
+          "Clara holt vorsichtig einen rostigen Schlüssel aus der Garage.": "Clara carefully fetches a rusty key from the garage.",
+          "Das Schloss knackt leise und der Deckel öffnet sich langsam.": "The lock clicks softly and the lid opens slowly.",
+          "In der Kiste liegen alte schwarz-weiße Fotos und ein Tagebuch.": "Inside the box lie old black-and-white photos and a diary.",
+          "Die Fotos zeigen ihren Großvater als jungen Mann auf Reisen.": "The photos show her grandfather as a young man traveling.",
+          "Clara setzt sich auf die Bank und beginnt fasziniert zu lesen.": "Clara sits down on the bench and begins reading fascinated."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a2-2",
+    "title": "Der verpasste Zug",
+    "germanTitle": "Der verpasste Zug",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A2",
+    "accentColor": "#4A7C59",
+    "description": "Ein hektischer Morgen führt zu unerwarteten Begegnungen.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der verpasste Zug",
+        "paragraphs": [
+          [
+            "Simon rennt so schnell er kann den Bahnsteig entlang.",
+            "Doch genau in diesem Moment schließen sich die Zugtüren.",
+            "Der Zug nach Frankfurt fährt langsam vor seinen Augen ab.",
+            "Simon seufzt tief und schaut auf die digitale Anzeige.",
+            "Der nächste Zug fährt erst in einer Stunde.",
+            "Er beschließt, im Bahnhofscafé einen heißen Kakao zu trinken.",
+            "Dort trifft er zufällig einen alten Schulfreund wieder.",
+            "Der verpasste Zug war im Nachhinein ein Glücksfall."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Simon rennt so schnell er kann den Bahnsteig entlang.": "Simon runs as fast as he can along the platform.",
+          "Doch genau in diesem Moment schließen sich die Zugtüren.": "But right at that moment, the train doors close.",
+          "Der Zug nach Frankfurt fährt langsam vor seinen Augen ab.": "The train to Frankfurt slowly departs right before his eyes.",
+          "Simon seufzt tief und schaut auf die digitale Anzeige.": "Simon sighs deeply and looks at the digital display.",
+          "Der nächste Zug fährt erst in einer Stunde.": "The next train doesn't leave for another hour.",
+          "Er beschließt, im Bahnhofscafé einen heißen Kakao zu trinken.": "He decides to drink a hot cocoa in the station cafe.",
+          "Dort trifft er zufällig einen alten Schulfreund wieder.": "There he unexpectedly runs into an old school friend.",
+          "Der verpasste Zug war im Nachhinein ein Glücksfall.": "The missed train turned out to be a stroke of luck in hindsight."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a2-3",
+    "title": "Ein Kochkurs in Köln",
+    "germanTitle": "Ein Kochkurs in Köln",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A2",
+    "accentColor": "#4A7C59",
+    "description": "Neue Rezepte und Gewürze mit Freunden ausprobieren.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Ein Kochkurs in Köln",
+        "paragraphs": [
+          [
+            "Laura nimmt an einem Abendkochkurs in Köln teil.",
+            "Der erfahrene Koch zeigt den Teilnehmern frische Gewürze.",
+            "Gemeinsam schneiden sie Gemüse und bereiten Saucen zu.",
+            "Es riecht wunderbar nach Knoblauch, Basilikum und Olivenöl.",
+            "Laura lernt, wie man perfekte hausgemachte Gnocchi macht.",
+            "Am Ende sitzen alle an einer langen Tafel zusammen.",
+            "Sie essen das köstliche Menü und stoßen mit Wein an."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Laura nimmt an einem Abendkochkurs in Köln teil.": "Laura takes part in an evening cooking class in Cologne.",
+          "Der erfahrene Koch zeigt den Teilnehmern frische Gewürze.": "The experienced chef shows fresh spices to the participants.",
+          "Gemeinsam schneiden sie Gemüse und bereiten Saucen zu.": "Together they chop vegetables and prepare sauces.",
+          "Es riecht wunderbar nach Knoblauch, Basilikum und Olivenöl.": "It smells wonderfully of garlic, basil, and olive oil.",
+          "Laura lernt, wie man perfekte hausgemachte Gnocchi macht.": "Laura learns how to make perfect homemade gnocchi.",
+          "Am Ende sitzen alle an einer langen Tafel zusammen.": "In the end, everyone sits together at a long table.",
+          "Sie essen das köstliche Menü und stoßen mit Wein an.": "They eat the delicious meal and toast with wine."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a2-4",
+    "title": "Der Flohmarkt-Fund",
+    "germanTitle": "Der Flohmarkt-Fund",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A2",
+    "accentColor": "#4A7C59",
+    "description": "Eine historische Uhr mit geheimnisvoller Gravur.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der Flohmarkt-Fund",
+        "paragraphs": [
+          [
+            "Maximilian entdeckt eine alte Messinguhr auf dem Trödelmarkt.",
+            "Das Zifferblatt hat römische Zahlen und feine Zeiger.",
+            "Auf der Rückseite ist eine geheimnisvolle Jahreszahl eingraviert: 1888.",
+            "Er kauft die Uhr für einen günstigen Preis.",
+            "Zuhause reinigt er das Messing vorsichtig mit einem Tuch.",
+            "Als er die Feder aufzieht, fängt das Werk sofort an zu ticken.",
+            "Die alte Uhr funktioniert wieder einwandfrei."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Maximilian entdeckt eine alte Messinguhr auf dem Trödelmarkt.": "Maximilian discovers an old brass clock at the flea market.",
+          "Das Zifferblatt hat römische Zahlen und feine Zeiger.": "The clock face has Roman numerals and delicate hands.",
+          "Auf der Rückseite ist eine geheimnisvolle Jahreszahl eingraviert: 1888.": "On the back a mysterious year is engraved: 1888.",
+          "Er kauft die Uhr für einen günstigen Preis.": "He buys the clock for a reasonable price.",
+          "Zuhause reinigt er das Messing vorsichtig mit einem Tuch.": "At home he carefully cleans the brass with a cloth.",
+          "Als er die Feder aufzieht, fängt das Werk sofort an zu ticken.": "When he winds the spring, the mechanism starts ticking immediately.",
+          "Die alte Uhr funktioniert wieder einwandfrei.": "The old clock works flawlessly once again."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a2-5",
+    "title": "Die Reise an die Ostsee",
+    "germanTitle": "Die Reise an die Ostsee",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A2",
+    "accentColor": "#4A7C59",
+    "description": "Meeresbrise, Strandkörbe und Bernstein auf Rügen.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Die Reise an die Ostsee",
+        "paragraphs": [
+          [
+            "Familie Richter verbringt den Urlaub auf der Insel Rügen.",
+            "Die steilen Kreidefelsen ragen weiß aus dem blauen Meer heraus.",
+            "Am breiten Sandstrand mieten sie einen gemütlichen Strandkorb.",
+            "Die Kinder suchen fleißig nach Bernstein im Spülsaum.",
+            "Ein frischer Seewind bläst ihnen durch die Haare.",
+            "Abends beobachten sie den Sonnenuntergang über dem Horizont.",
+            "Der Urlaub an der Ostsee ist unvergesslich."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Familie Richter verbringt den Urlaub auf der Insel Rügen.": "The Richter family spends their vacation on the island of Rügen.",
+          "Die steilen Kreidefelsen ragen weiß aus dem blauen Meer heraus.": "The steep chalk cliffs rise white out of the blue sea.",
+          "Am breiten Sandstrand mieten sie einen gemütlichen Strandkorb.": "On the wide sandy beach they rent a cozy beach chair.",
+          "Die Kinder suchen fleißig nach Bernstein im Spülsaum.": "The children diligently search for amber in the tide line.",
+          "Ein frischer Seewind bläst ihnen durch die Haare.": "A fresh sea breeze blows through their hair.",
+          "Abends beobachten sie den Sonnenuntergang über dem Horizont.": "In the evening they watch the sunset over the horizon.",
+          "Der Urlaub an der Ostsee ist unvergesslich.": "The vacation at the Baltic Sea is unforgettable."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a2-6",
+    "title": "Der Regentag in Dresden",
+    "germanTitle": "Der Regentag in Dresden",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A2",
+    "accentColor": "#4A7C59",
+    "description": "Museumsbesuch in der berühmten Gemäldegalerie.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der Regentag in Dresden",
+        "paragraphs": [
+          [
+            "Dichte graue Wolken hängen über den Dächern von Dresden.",
+            "Weil es stark regnet, besucht Emil das berühmte Museum Zwinger.",
+            "Er betrachtet beeindruckt die Gemälde alter Meister.",
+            "Besonders die 'Sextinische Madonna' zieht ihn in ihren Bann.",
+            "Die ruhige Atmosphäre im Museum tut seiner Seele gut.",
+            "Als er wieder herausgeht, hat der Regen aufgehört.",
+            "Ein wunderschöner Regenbogen spannt sich über die Elbe."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Dichte graue Wolken hängen über den Dächern von Dresden.": "Thick gray clouds hang over the roofs of Dresden.",
+          "Weil es stark regnet, besucht Emil das berühmte Museum Zwinger.": "Because it is raining heavily, Emil visits the famous Zwinger museum.",
+          "Er betrachtet beeindruckt die Gemälde alter Meister.": "He impressively contemplates the paintings of old masters.",
+          "Besonders die 'Sextinische Madonna' zieht ihn in ihren Bann.": "Especially the 'Sistine Madonna' captivates him.",
+          "Die ruhige Atmosphäre im Museum tut seiner Seele gut.": "The peaceful atmosphere in the museum does his soul good.",
+          "Als er wieder herausgeht, hat der Regen aufgehört.": "When he steps back outside, the rain has stopped.",
+          "Ein wunderschöner Regenbogen spannt sich über die Elbe.": "A beautiful rainbow stretches across the Elbe river."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a2-7",
+    "title": "Ein Treffen am Platz",
+    "germanTitle": "Ein Treffen am Platz",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A2",
+    "accentColor": "#4A7C59",
+    "description": "Straßenkünstler und Musikanten auf dem Marienplatz.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Ein Treffen am Platz",
+        "paragraphs": [
+          [
+            "Der Marienplatz ist das Herzstück der bayerischen Landeshauptstadt.",
+            "Um elf Uhr versammeln sich viele Touristen vor dem Rathaus.",
+            "Das berühmte Glockenspiel fängt an zu spielen.",
+            "Kupferne Figuren drehen sich melodisch im Turm.",
+            "Straßenmusiker spielen klassische Stücke auf der Violine.",
+            "Die Stimmung ist fröhlich und lebendig.",
+            "München zeigt sich heute von seiner besten Seite."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Der Marienplatz ist das Herzstück der bayerischen Landeshauptstadt.": "Marienplatz is the heart of the Bavarian state capital.",
+          "Um elf Uhr versammeln sich viele Touristen vor dem Rathaus.": "At eleven o'clock many tourists gather in front of the town hall.",
+          "Das berühmte Glockenspiel fängt an zu spielen.": "The famous carillon starts to play.",
+          "Kupferne Figuren drehen sich melodisch im Turm.": "Copper figures turn melodiously inside the tower.",
+          "Straßenmusiker spielen klassische Stücke auf der Violine.": "Street musicians play classical pieces on the violin.",
+          "Die Stimmung ist fröhlich und lebendig.": "The atmosphere is joyful and lively.",
+          "München zeigt sich heute von seiner besten Seite.": "Munich shows itself from its best side today."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a2-8",
+    "title": "Das alte Tagebuch",
+    "germanTitle": "Das alte Tagebuch",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A2",
+    "accentColor": "#4A7C59",
+    "description": "Geschichten aus vergangenen Jahrzehnten entdecken.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Das alte Tagebuch",
+        "paragraphs": [
+          [
+            "Auf dem Dachboden entdeckt Jonas ein staubiges Buch in Leder.",
+            "Es ist das persönliche Tagebuch seiner Urgroßmutter aus dem Jahr 1940.",
+            "Die altmodische Sütterlinschrift ist schwer zu lesen.",
+            "Doch Satz für Satz entschlüsselt Jonas die berührenden Zeilen.",
+            "Sie schreibt über ihre Träume, Ängste und die große Liebe.",
+            "Jonas fühlt sich seiner Familie plötzlich ganz nah.",
+            "Geschichte wird durch persönliche Worte lebendig."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Auf dem Dachboden entdeckt Jonas ein staubiges Buch in Leder.": "In the attic Jonas discovers a dusty book in leather.",
+          "Es ist das persönliche Tagebuch seiner Urgroßmutter aus dem Jahr 1940.": "It is his great-grandmother's personal diary from the year 1940.",
+          "Die altmodische Sütterlinschrift ist schwer zu lesen.": "The old-fashioned Sütterlin handwriting is difficult to read.",
+          "Doch Satz für Satz entschlüsselt Jonas die berührenden Zeilen.": "But sentence by sentence Jonas decodes the touching lines.",
+          "Sie schreibt über ihre Träume, Ängste und die große Liebe.": "She writes about her dreams, fears, and great love.",
+          "Jonas fühlt sich seiner Familie plötzlich ganz nah.": "Jonas suddenly feels very close to his family.",
+          "Geschichte wird durch persönliche Worte lebendig.": "History comes alive through personal words."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a2-9",
+    "title": "Der Kunstwettbewerb",
+    "germanTitle": "Der Kunstwettbewerb",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A2",
+    "accentColor": "#4A7C59",
+    "description": "Kreativität, Farben und die Auszeichnung in der Galerie.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Der Kunstwettbewerb",
+        "paragraphs": [
+          [
+            "Nora malt seit Wochen an einem großen Ölgemälde.",
+            "Es zeigt eine bunte Landschaft bei Sonnenaufgang.",
+            "Sie reicht ihr Kunstwerk beim städtischen Jugendwettbewerb ein.",
+            "Am Tag der Vernissage hängen viele beeindruckende Bilder an den Wänden.",
+            "Die Jury gibt schließlich die Gewinner bekannt.",
+            "Nora gewinnt überraschend den zweiten Preis!",
+            "Stolz nimmt sie ihre Urkunde und den Pinsel-Gutschein entgegen."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Nora malt seit Wochen an einem großen Ölgemälde.": "Nora has been painting a large oil painting for weeks.",
+          "Es zeigt eine bunte Landschaft bei Sonnenaufgang.": "It shows a colorful landscape at sunrise.",
+          "Sie reicht ihr Kunstwerk beim städtischen Jugendwettbewerb ein.": "She submits her artwork to the municipal youth competition.",
+          "Am Tag der Vernissage hängen viele beeindruckende Bilder an den Wänden.": "On the day of the exhibition opening, many impressive pictures hang on the walls.",
+          "Die Jury gibt schließlich die Gewinner bekannt.": "The jury finally announces the winners.",
+          "Nora gewinnt überraschend den zweiten Preis!": "Nora surprisingly wins second prize!",
+          "Stolz nimmt sie ihre Urkunde und den Pinsel-Gutschein entgegen.": "Proudly she accepts her certificate and paint brush voucher."
+        }
+      }
+    ]
+  },
+  {
+    "id": "a2-10",
+    "title": "Die Überraschungsparty",
+    "germanTitle": "Die Überraschungsparty",
+    "author": "Antigravity German",
+    "translator": "German Learning Edition",
+    "level": "A2",
+    "accentColor": "#4A7C59",
+    "description": "Geheime Vorbereitungen für den dreißigsten Geburtstag.",
+    "totalChapters": 1,
+    "chapters": [
+      {
+        "id": 1,
+        "title": "Die Überraschungsparty",
+        "paragraphs": [
+          [
+            "Tim wird am Samstag dreißig Jahre alt.",
+            "Seine Freunde planen Heimlich eine riesige Überraschungsparty.",
+            "Sie schmücken das Wohnzimmer mit Luftballons und Girlanden.",
+            "Als Tim ahnungslos die Tür aufschließt, geht das Licht an.",
+            "Alle rufen laut: 'Überraschung und alles Gute!'",
+            "Tim ist sprachlos vor Freude.",
+            "Es wird eine unvergessliche Feier mit allen seinen Freunden."
+          ]
+        ],
+        "sentenceTranslations": {
+          "Tim wird am Samstag dreißig Jahre alt.": "Tim turns thirty years old on Saturday.",
+          "Seine Freunde planen Heimlich eine riesige Überraschungsparty.": "His friends secretly plan a huge surprise party.",
+          "Sie schmücken das Wohnzimmer mit Luftballons und Girlanden.": "They decorate the living room with balloons and garlands.",
+          "Als Tim ahnungslos die Tür aufschließt, geht das Licht an.": "When Tim unsuspectingly unlocks the door, the lights turn on.",
+          "Alle rufen laut: 'Überraschung und alles Gute!'": "Everyone shouts out loud: 'Surprise and all the best!'",
+          "Tim ist sprachlos vor Freude.": "Tim is speechless with joy.",
+          "Es wird eine unvergessliche Feier mit allen seinen Freunden.": "It becomes an unforgettable celebration with all his friends."
+        }
+      }
+    ]
+  }
+]
